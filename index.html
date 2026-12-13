@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<title>Contz Fitness — Weekly Tracker</title>
+<style>
+:root{--bg:#101114;--panel:#191b20;--panel2:#20232a;--gold:#e5bd55;--text:#f4f1e8;--muted:#a9a9a5;--line:#30333b;--green:#69c58a;--red:#e27b72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 18px 20px;background:linear-gradient(135deg,#191a1f,#282319);border-bottom:1px solid var(--line)}
+.wrap{max-width:980px;margin:auto;padding:0 16px}h1{font-size:clamp(27px,5vw,38px);margin:0;color:var(--gold)}header p{color:var(--muted);margin:6px 0 0}
+main{padding:22px 0 50px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:14px}
+.stat-label{color:var(--muted);font-size:13px}.stat{font-size:28px;font-weight:750;color:var(--gold)}
+h2{font-size:19px;margin:0 0 12px}h3{font-size:16px;margin:0 0 4px}
+button{border:0;border-radius:11px;padding:11px 15px;background:var(--gold);color:#171717;font-weight:750;font-size:14px;cursor:pointer}
+button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.progress{height:10px;background:#30333b;border-radius:20px;overflow:hidden;margin-top:9px}
+.bar{height:100%;width:0;background:var(--green);transition:width .2s}
+.day{padding:13px 0;border-top:1px solid var(--line)}.day:first-of-type{border-top:0}
+.day.today{background:#28251c;margin:0 -9px;padding:13px 9px;border-radius:10px;border:1px solid #66552a}
+.day.done h3:after{content:"  ✓";color:var(--green)}
+.small{color:var(--muted);font-size:13px}.tag{font-size:12px;padding:4px 8px;border-radius:20px;background:var(--panel2);color:var(--muted)}
+.todaybox{border-color:#66552a}.exercise{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.exercise:first-of-type{border-top:0}.exercise label{display:flex;gap:10px;align-items:flex-start}
+input[type=checkbox]{accent-color:var(--gold);width:19px;height:19px;margin-top:2px}
+.timer{text-align:center}.time{font-size:clamp(48px,12vw,70px);font-weight:800;letter-spacing:2px;color:var(--gold);font-variant-numeric:tabular-nums;margin:8px 0}
+.timer-controls{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.timer input{width:76px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;color:var(--text);padding:9px;font-size:16px}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:15px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>CONTZ FITNESS</h1>
+  <p>Beginner weekly tracker · Bergerak sedikit demi sedikit.</p>
+</div></header>
+<main class="wrap">
+  <section class="grid">
+    <div class="card"><div class="stat-label">Aktiviti minggu ini</div><div class="stat" id="doneStat">0 / 7</div><div class="small">Hari ditanda selesai</div></div>
+    <div class="card"><div class="stat-label">Progress mingguan</div><div class="stat" id="percentStat">0%</div><div class="progress"><div class="bar" id="weekBar"></div></div></div>
+  </section>
+
+  <section class="card todaybox">
+    <div class="row"><div><div class="stat-label" id="todayDate"></div><h2 style="margin:3px 0" id="todayTitle">Aktiviti hari ini</h2></div><span class="tag" id="todayTag">HARI INI</span></div>
+    <p class="small" id="todayDescription"></p>
+    <div id="todayExercises"></div>
+    <div class="row" style="margin-top:12px"><span class="small" id="todayStatus">Belum ditanda selesai</span><button id="completeToday">Tandakan hari selesai</button></div>
+  </section>
+
+  <section class="card">
+    <div class="row"><h2>Jadual mingguan</h2><span class="tag" id="weekRange"></span></div>
+    <div id="schedule"></div>
+    <p class="small">Tanda sesuatu hari selepas aktiviti dibuat. Hari rehat juga dikira sebagai sebahagian daripada rutin.</p>
+  </section>
+
+  <section class="card timer">
+    <h2>⏱️ Timer senaman</h2>
+    <p class="small">Pilih tempoh untuk aktiviti atau rehat. Timer berjalan walaupun skrin ditukar, tetapi jangan bergantung padanya untuk keselamatan.</p>
+    <div class="row" style="justify-content:center;margin:10px 0">
+      <label class="small">Minit <input id="mins" type="number" min="0" max="99" value="0"></label>
+      <label class="small">Saat <input id="secs" type="number" min="0" max="59" value="30"></label>
+    </div>
+    <div class="time" id="clock">00:30</div>
+    <div class="timer-controls">
+      <button id="start">Mula</button><button class="secondary" id="pause">Pause</button><button class="secondary" id="reset">Reset</button>
+      <button class="secondary" id="quick20">20s</button><button class="secondary" id="quick30">30s</button><button class="secondary" id="quickRest">Rehat 40s</button>
+    </div>
+    <p class="small" id="timerMessage" aria-live="polite">Sedia bila kau dah bersedia.</p>
+  </section>
+
+  <section class="card">
+    <h2>Nota keselamatan</h2>
+    <ul class="small" style="padding-left:20px;margin-bottom:0">
+      <li>Mulakan dengan warm-up ringan selama 5 minit.</li>
+      <li>Buat gerakan perlahan dan berhenti jika sakit, pening atau sesak nafas luar biasa.</li>
+      <li>Tak perlu skipping. Berjalan atau marching di tempat ialah pilihan low-impact.</li>
+      <li>Minum air, makan secara teratur dan beri badan masa untuk pulih.</li>
+    </ul>
+  </section>
+  <footer>Data tracker disimpan pada browser/peranti ini sahaja. Jika clear data browser atau tukar peranti, rekod mungkin hilang.</footer>
+</main>
+<script>
+const plan = [
+ {name:"Isnin",title:"Full Body Beginner",desc:"Satu pusingan dahulu; rehat bila perlu.",items:["Wall push-up — 8 hingga 10 kali","Chair squat — 8 hingga 10 kali","Marching in place — 1 minit"]},
+ {name:"Selasa",title:"Walking Day",desc:"Berjalan santai pada kadar yang selesa.",items:["Berjalan — 15 hingga 20 minit"]},
+ {name:"Rabu",title:"Active Recovery",desc:"Hari ringan untuk kekal bergerak dan pulih.",items:["Regangan ringan — 5 minit","Berjalan santai — 5 hingga 10 minit"]},
+ {name:"Khamis",title:"Full Body Beginner",desc:"Satu pusingan dahulu; utamakan teknik yang selesa.",items:["Wall push-up — 8 hingga 10 kali","Chair squat — 8 hingga 10 kali","Glute bridge — 8 hingga 10 kali"]},
+ {name:"Jumaat",title:"Walking Day",desc:"Berjalan santai; boleh pecahkan kepada sesi pendek.",items:["Berjalan — 15 hingga 20 minit"]},
+ {name:"Sabtu",title:"Fun Cardio",desc:"Pilih aktiviti ringan yang kau suka.",items:["Berjalan atau menari — 10 hingga 15 minit"]},
+ {name:"Ahad",title:"Rest Day",desc:"Rehat dan pulihkan badan. Tak perlu senaman formal.",items:["Rehat","Jika mahu, berjalan santai sekejap"]}
+];
+const dayIndex=(new Date().getDay()+6)%7;
+const today=plan[dayIndex];
+const todayKey=new Date().toISOString().slice(0,10);
+const storageKey="contzFitnessTrackerV1";
+let store={};
+try{store=JSON.parse(localStorage.getItem(storageKey)||"{}")}catch(e){store={}}
+if(!store.days)store.days={};
+function mondayOf(date){const d=new Date(date);d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d}
+const monday=mondayOf(new Date());
+const weekKey=monday.toISOString().slice(0,10);
+if(store.week!==weekKey){store.week=weekKey;store.days={};}
+function save(){localStorage.setItem(storageKey,JSON.stringify(store));}
+function dateText(d){return d.toLocaleDateString("ms-MY",{day:"numeric",month:"short"})}
+document.getElementById("todayDate").textContent=new Date().toLocaleDateString("ms-MY",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+document.getElementById("todayTitle").textContent=today.title;
+document.getElementById("todayDescription").textContent=today.desc;
+document.getElementById("todayExercises").innerHTML=today.items.map(x=>`<div class="exercise"><span>${x}</span></div>`).join("");
+document.getElementById("weekRange").textContent=dateText(monday)+" – "+dateText(new Date(monday.getTime()+6*86400000));
+function render(){
+ const count=plan.filter((p,i)=>store.days[i]).length, pct=Math.round(count/7*100);
+ document.getElementById("doneStat").textContent=count+" / 7";
+ document.getElementById("percentStat").textContent=pct+"%";
+ document.getElementById("weekBar").style.width=pct+"%";
+ document.getElementById("schedule").innerHTML=plan.map((p,i)=>{
+  const d=new Date(monday);d.setDate(monday.getDate()+i);
+  return `<div class="day ${i===dayIndex?"today":""} ${store.days[i]?"done":""}">
+   <div class="row"><div><h3>${p.name} ${i===dayIndex?'<span class="tag">Hari ini</span>':""}</h3><div>${p.title}</div><div class="small">${p.items.join(" · ")}</div></div>
+   <label class="small"><input type="checkbox" data-day="${i}" ${store.days[i]?"checked":""}> Selesai</label></div>
+  </div>`;
+ }).join("");
+ document.querySelectorAll("[data-day]").forEach(el=>el.addEventListener("change",e=>{store.days[e.target.dataset.day]=e.target.checked;save();render()}));
+ const done=!!store.days[dayIndex];
+ document.getElementById("todayStatus").textContent=done?"Hari ini sudah ditanda selesai ✓":"Belum ditanda selesai";
+ document.getElementById("completeToday").textContent=done?"Batalkan tanda selesai":"Tandakan hari selesai";
+}
+document.getElementById("completeToday").addEventListener("click",()=>{store.days[dayIndex]=!store.days[dayIndex];save();render()});
+render();
+
+// Timer
+let remaining=30, interval=null;
+const clock=document.getElementById("clock"), msg=document.getElementById("timerMessage");
+function showTime(){clock.textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0")}
+function stop(){if(interval){clearInterval(interval);interval=null}}
+function setTime(s){stop();remaining=Math.max(0,s);document.getElementById("mins").value=Math.floor(remaining/60);document.getElementById("secs").value=remaining%60;showTime();msg.textContent="Timer sedia."}
+document.getElementById("start").onclick=()=>{if(interval)return;if(remaining<=0){msg.textContent="Tetapkan masa dahulu.";return}msg.textContent="Timer sedang berjalan…";interval=setInterval(()=>{remaining--;showTime();if(remaining<=0){stop();msg.textContent="Masa tamat. Rehat sekejap dan sambung hanya jika selesa.";if("vibrate" in navigator)navigator.vibrate(180)}},1000)};
+document.getElementById("pause").onclick=()=>{stop();msg.textContent="Timer dijeda."};
+document.getElementById("reset").onclick=()=>setTime((Number(document.getElementById("mins").value)||0)*60+(Number(document.getElementById("secs").value)||0));
+document.getElementById("quick20").onclick=()=>setTime(20);
+document.getElementById("quick30").onclick=()=>setTime(30);
+document.getElementById("quickRest").onclick=()=>setTime(40);
+showTime();
+</script>
+</body>
+</html>
