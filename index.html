@@ -1179,21 +1179,24 @@ footer {
       </div>
       <div>
         <h1>CONTZ FITNESS</h1>
-        <p>Dark Fantasy Weekly Tracker · Bergerak sedikit demi sedikit.</p>
+        <p data-i18n="brandSubtitle">Dark Fantasy Weekly Tracker · Bergerak sedikit demi sedikit.</p>
       </div>
     </div>
 
     <div class="header-actions">
-      <nav class="nav-pills" aria-label="Navigasi bahagian">
-        <a class="nav-pill" href="#questSection">Misi Harian</a>
-        <a class="nav-pill" href="#timerSection">Timer</a>
-        <a class="nav-pill" href="#chartsSection">Analitik</a>
-        <a class="nav-pill" href="#scheduleSection">Jadual</a>
-        <a class="nav-pill" href="#historySection">Sejarah</a>
+      <nav class="nav-pills" aria-label="Section navigation">
+        <a class="nav-pill" href="#questSection" data-i18n="navQuest">Misi Harian</a>
+        <a class="nav-pill" href="#timerSection" data-i18n="navTimer">Timer</a>
+        <a class="nav-pill" href="#chartsSection" data-i18n="navAnalytics">Analitik</a>
+        <a class="nav-pill" href="#scheduleSection" data-i18n="navSchedule">Jadual</a>
+        <a class="nav-pill" href="#historySection" data-i18n="navHistory">Sejarah</a>
       </nav>
+      <button type="button" class="btn-mystic btn-sm" id="langToggleBtn" title="Switch language / Tukar bahasa">
+        <span id="langToggleLabel">EN</span>
+      </button>
       <button type="button" class="btn-secondary btn-sm" id="openSettings" aria-haspopup="dialog">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-        Tetapan
+        <span data-i18n="settingsBtn">Tetapan</span>
       </button>
     </div>
   </div>
@@ -1218,44 +1221,44 @@ footer {
           <span id="xpLevelLabel">Kemajuan ke Level 2</span>
           <strong id="xpFraction">0 / 100 XP</strong>
         </div>
-        <div class="progress" aria-label="Kemajuan XP">
+        <div class="progress" aria-label="XP progress">
           <div class="bar bar-purple" id="xpBar"></div>
         </div>
-        <p class="tiny" style="margin:7px 0 0">XP diperoleh daripada sesi selesai yang direkodkan dan pencapaian. Hari Ahad kekal sebagai Hari Rehat untuk pemulihan badan.</p>
+        <p class="tiny" style="margin:7px 0 0" data-i18n="profileXpNote">XP diperoleh daripada sesi selesai yang direkodkan dan pencapaian. Hari Ahad kekal sebagai Hari Rehat untuk pemulihan badan.</p>
       </div>
 
       <div class="profile-badges-mini">
         <span class="tag" id="headerWeekRange">Minggu ini</span>
-        <span class="tiny" id="restFriendlyNote">Pemulihan sama penting dengan latihan</span>
+        <span class="tiny" id="restFriendlyNote" data-i18n="restFriendlyNote">Pemulihan sama penting dengan latihan</span>
       </div>
     </div>
   </section>
 
   <!-- DASHBOARD STATISTICS -->
-  <section class="kpi-grid" aria-label="Statistik Mingguan">
+  <section class="kpi-grid" aria-label="Weekly statistics">
     <div class="kpi-card">
       <div class="kpi-head">
-        <span>Hari Minggu Ini</span>
+        <span data-i18n="kpiDaysTitle">Hari Minggu Ini</span>
         <svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
       </div>
       <div class="kpi-value" id="doneStat">0 / 7</div>
       <div class="progress"><div class="bar bar-green" id="daysBar"></div></div>
-      <div class="kpi-sub">Hari ditanda selesai</div>
+      <div class="kpi-sub" data-i18n="kpiDaysSub">Hari ditanda selesai</div>
     </div>
 
     <div class="kpi-card">
       <div class="kpi-head">
-        <span>Progress Mingguan</span>
+        <span data-i18n="kpiProgressTitle">Progress Mingguan</span>
         <svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
       </div>
       <div class="kpi-value" id="percentStat">0%</div>
       <div class="progress"><div class="bar" id="weekBar"></div></div>
-      <div class="kpi-sub">Sasaran konsisten mingguan</div>
+      <div class="kpi-sub" data-i18n="kpiProgressSub">Sasaran konsisten mingguan</div>
     </div>
 
     <div class="kpi-card">
       <div class="kpi-head">
-        <span>Jumlah Minit</span>
+        <span data-i18n="kpiMinutesTitle">Jumlah Minit</span>
         <svg class="kpi-icon purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
       </div>
       <div class="kpi-value purple" id="minutesStat">0 min</div>
@@ -1265,7 +1268,7 @@ footer {
 
     <div class="kpi-card">
       <div class="kpi-head">
-        <span>Streak Semasa</span>
+        <span data-i18n="kpiStreakTitle">Streak Semasa</span>
         <svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-3-2-5.5-3-7.5 2.5 1 5 4 5 8a8 8 0 1 1-16 0c0-4 2.5-7 8-9z"/></svg>
       </div>
       <div class="kpi-value" id="streakStat">0 hari</div>
@@ -1275,12 +1278,12 @@ footer {
 
     <div class="kpi-card">
       <div class="kpi-head">
-        <span>Jumlah Sesi</span>
+        <span data-i18n="kpiSessionsTitle">Jumlah Sesi</span>
         <svg class="kpi-icon purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
       </div>
       <div class="kpi-value purple" id="totalSessionsStat">0</div>
       <div class="progress"><div class="bar bar-purple" id="sessionsBar"></div></div>
-      <div class="kpi-sub">Semua rekod terkumpul</div>
+      <div class="kpi-sub" data-i18n="kpiSessionsSub">Semua rekod terkumpul</div>
     </div>
   </section>
 
@@ -1303,7 +1306,7 @@ footer {
 
       <div class="quest-progress-box">
         <div class="row" style="margin-bottom:6px">
-          <span class="tiny" style="color:var(--text);font-weight:600">Kemajuan Misi Harian</span>
+          <span class="tiny" style="color:var(--text);font-weight:600" data-i18n="dailyQuestProgressLabel">Kemajuan Misi Harian</span>
           <span class="tiny" id="dailyQuestProgressText">0 / 0 tugasan</span>
         </div>
         <div class="progress">
@@ -1324,13 +1327,13 @@ footer {
       <div class="row" style="margin-bottom:4px">
         <h2>
           <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/><path d="M12 2v3"/></svg>
-          Timer Senaman
+          <span data-i18n="timerTitle">Timer Senaman</span>
         </h2>
-        <button type="button" class="btn-secondary btn-sm" id="quickMuteBtn" title="Tukar bunyi on/off">
+        <button type="button" class="btn-secondary btn-sm" id="quickMuteBtn" title="Toggle sound">
           <span id="quickMuteLabel">Bunyi: ON</span>
         </button>
       </div>
-      <p class="small" style="text-align:left;margin:4px 0 8px">Pilih tempoh aktiviti atau rehat. Bunyi notifikasi akan dimainkan sebaik sahaja kiraan tamat.</p>
+      <p class="small" style="text-align:left;margin:4px 0 8px" data-i18n="timerDesc">Pilih tempoh aktiviti atau rehat. Bunyi notifikasi akan dimainkan sebaik sahaja kiraan tamat.</p>
 
       <div class="timer-ring-wrap">
         <svg class="timer-ring" viewBox="0 0 200 200" aria-hidden="true">
@@ -1351,36 +1354,36 @@ footer {
       </div>
 
       <div class="timer-inputs">
-        <label>Minit
+        <label><span data-i18n="minsLabel">Minit</span>
           <input id="mins" type="number" min="0" max="99" value="0" inputmode="numeric">
         </label>
-        <label>Saat
+        <label><span data-i18n="secsLabel">Saat</span>
           <input id="secs" type="number" min="0" max="59" value="30" inputmode="numeric">
         </label>
       </div>
 
       <div class="timer-controls">
         <button type="button" class="btn-primary" id="start">Mula</button>
-        <button type="button" class="btn-secondary" id="pause" disabled>Pause</button>
-        <button type="button" class="btn-secondary" id="reset">Reset</button>
+        <button type="button" class="btn-secondary" id="pause" disabled data-i18n="pauseBtn">Pause</button>
+        <button type="button" class="btn-secondary" id="reset" data-i18n="resetBtn">Reset</button>
       </div>
 
       <div class="timer-presets">
         <button type="button" class="btn-secondary btn-sm" id="quick20">20s</button>
         <button type="button" class="btn-secondary btn-sm" id="quick30">30s</button>
-        <button type="button" class="btn-mystic btn-sm" id="quickRest">Rehat 40s</button>
+        <button type="button" class="btn-mystic btn-sm" id="quickRest" data-i18n="quickRestBtn">Rehat 40s</button>
       </div>
 
       <div class="timer-audio-bar">
         <label class="volume-wrap">
           <span>Vol</span>
-          <input type="range" id="timerVolume" min="0" max="100" value="70" aria-label="Kelantangan bunyi timer">
+          <input type="range" id="timerVolume" min="0" max="100" value="70" aria-label="Timer volume">
           <span id="timerVolumeLabel">70%</span>
         </label>
-        <button type="button" class="btn-secondary btn-sm" id="testSoundBtn">Uji Bunyi</button>
+        <button type="button" class="btn-secondary btn-sm" id="testSoundBtn" data-i18n="testSoundBtn">Uji Bunyi</button>
       </div>
 
-      <div class="timer-banner" id="timerCompleteBanner" role="status" aria-live="assertive">
+      <div class="timer-banner" id="timerCompleteBanner" role="status" aria-live="assertive" data-i18n="timerCompleteBanner">
         Masa tamat! Tarik nafas, rehat sekejap dan sambung hanya jika selesa.
       </div>
       <p class="small" id="timerMessage" aria-live="polite" style="margin:10px 0 0">Sedia bila kau dah bersedia.</p>
@@ -1392,30 +1395,30 @@ footer {
     <div class="row">
       <h2>
         <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        Pencapaian (Achievements)
+        <span data-i18n="achievementsTitle">Pencapaian (Achievements)</span>
       </h2>
       <span class="tag tag-purple" id="achievementsSummaryTag">0 / 4 Terbuka</span>
     </div>
-    <p class="small" style="margin:6px 0 0">Dibuka secara automatik berdasarkan kemajuan sebenar yang direkodkan.</p>
+    <p class="small" style="margin:6px 0 0" data-i18n="achievementsSub">Dibuka secara automatik berdasarkan kemajuan sebenar yang direkodkan.</p>
     <div class="achievements-grid" id="achievementsGrid"></div>
   </section>
 
   <!-- DATA VISUALIZATION -->
-  <section id="chartsSection" aria-label="Visualisasi Data">
+  <section id="chartsSection" aria-label="Data visualization">
     <div class="charts-grid">
       <div class="card chart-card">
         <div class="row">
           <h2>
             <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="12" width="4" height="8"/><rect x="10" y="7" width="4" height="13"/><rect x="17" y="3" width="4" height="17"/></svg>
-            Penyelesaian Mingguan
+            <span data-i18n="chartWeeklyTitle">Penyelesaian Mingguan</span>
           </h2>
-          <span class="tag tag-muted">Isnin – Ahad</span>
+          <span class="tag tag-muted" data-i18n="chartWeeklyTag">Isnin – Ahad</span>
         </div>
         <div class="chart-wrap">
           <canvas id="weeklyBarChart"></canvas>
           <div class="empty-overlay hidden" id="weeklyBarEmpty">
-            <strong>Belum Ada Rekod Minggu Ini</strong>
-            <span>Tandakan mana-mana hari selesai untuk melihat graf bar Isnin hingga Ahad.</span>
+            <strong data-i18n="chartWeeklyEmptyTitle">Belum Ada Rekod Minggu Ini</strong>
+            <span data-i18n="chartWeeklyEmptyDesc">Tandakan mana-mana hari selesai untuk melihat graf bar Isnin hingga Ahad.</span>
           </div>
         </div>
       </div>
@@ -1424,7 +1427,7 @@ footer {
         <div class="row">
           <h2>
             <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 10 10"/></svg>
-            Progress Minggu Ini
+            <span data-i18n="chartProgressTitle">Progress Minggu Ini</span>
           </h2>
           <span class="tag" id="progressChartTag">0 / 7 Hari</span>
         </div>
@@ -1441,15 +1444,15 @@ footer {
         <div class="row">
           <h2>
             <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
-            Taburan Kategori Aktiviti
+            <span data-i18n="chartDistTitle">Taburan Kategori Aktiviti</span>
           </h2>
-          <span class="tag tag-purple">Semua Rekod</span>
+          <span class="tag tag-purple" data-i18n="chartDistTag">Semua Rekod</span>
         </div>
         <div class="chart-wrap">
           <canvas id="categoryDistChart"></canvas>
           <div class="empty-overlay hidden" id="categoryDistEmpty">
-            <strong>Tiada Data Kategori Lagi</strong>
-            <span>Selesaikan sesi pertama anda untuk melihat pecahan Full Body, Walking, Recovery & Cardio.</span>
+            <strong data-i18n="chartDistEmptyTitle">Tiada Data Kategori Lagi</strong>
+            <span data-i18n="chartDistEmptyDesc">Selesaikan sesi pertama anda untuk melihat pecahan Full Body, Walking, Recovery &amp; Cardio.</span>
           </div>
         </div>
       </div>
@@ -1458,15 +1461,15 @@ footer {
         <div class="row">
           <h2>
             <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-            Sejarah Kemajuan Mingguan
+            <span data-i18n="chartHistoryTitle">Sejarah Kemajuan Mingguan</span>
           </h2>
           <span class="tag tag-muted" id="historyChartTag">Data Sebenar</span>
         </div>
         <div class="chart-wrap">
           <canvas id="historyLineChart"></canvas>
           <div class="empty-overlay hidden" id="historyLineEmpty">
-            <strong>Menunggu Sejarah Mingguan</strong>
-            <span>Hanya data sebenar dipaparkan. Rekodkan aktiviti untuk mula membina graf sejarah mingguan anda.</span>
+            <strong data-i18n="chartHistoryEmptyTitle">Menunggu Sejarah Mingguan</strong>
+            <span data-i18n="chartHistoryEmptyDesc">Hanya data sebenar dipaparkan. Rekodkan aktiviti untuk mula membina graf sejarah mingguan anda.</span>
           </div>
         </div>
       </div>
@@ -1478,12 +1481,12 @@ footer {
     <div class="row">
       <h2>
         <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        Jadual Misi Mingguan
+        <span data-i18n="scheduleTitle">Jadual Misi Mingguan</span>
       </h2>
       <span class="tag" id="weekRange"></span>
     </div>
     <div class="schedule-list" id="schedule"></div>
-    <p class="small" style="margin:12px 0 0">Tanda sesuatu hari selepas aktiviti dibuat. Hari rehat juga dikira sebagai sebahagian daripada rutin.</p>
+    <p class="small" style="margin:12px 0 0" data-i18n="scheduleNote">Tanda sesuatu hari selepas aktiviti dibuat. Hari rehat juga dikira sebagai sebahagian daripada rutin.</p>
   </section>
 
   <!-- WORKOUT HISTORY -->
@@ -1491,11 +1494,11 @@ footer {
     <div class="row">
       <h2>
         <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
-        Sejarah Senaman
+        <span data-i18n="historyTitle">Sejarah Senaman</span>
       </h2>
       <span class="tag tag-purple" id="historyWeekCount">0 Minggu Direkod</span>
     </div>
-    <p class="small" style="margin:6px 0 0">Rekod minggu terdahulu dikekalkan secara automatik. Pilih mana-mana minggu untuk menyemak tarikh yang telah selesai.</p>
+    <p class="small" style="margin:6px 0 0" data-i18n="historySub">Rekod minggu terdahulu dikekalkan secara automatik. Pilih mana-mana minggu untuk menyemak tarikh yang telah selesai.</p>
 
     <div class="history-grid">
       <div class="history-list" id="historyWeeksList"></div>
@@ -1507,9 +1510,9 @@ footer {
   <section class="card">
     <h2>
       <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-      Nota Keselamatan
+      <span data-i18n="safetyTitle">Nota Keselamatan</span>
     </h2>
-    <ul class="safety-list">
+    <ul class="safety-list" id="safetyList">
       <li>Mulakan dengan warm-up ringan selama 5 minit.</li>
       <li>Buat gerakan perlahan dan berhenti jika sakit, pening atau sesak nafas luar biasa.</li>
       <li>Tak perlu skipping. Berjalan atau marching di tempat ialah pilihan low-impact.</li>
@@ -1517,7 +1520,7 @@ footer {
     </ul>
   </section>
 
-  <footer>Data tracker disimpan pada browser/peranti ini sahaja (kunci <code>contzFitnessTrackerV1</code>). Jika clear data browser atau tukar peranti, rekod mungkin hilang.</footer>
+  <footer id="footerNote">Data tracker disimpan pada browser/peranti ini sahaja (kunci <code>contzFitnessTrackerV1</code>). Jika clear data browser atau tukar peranti, rekod mungkin hilang.</footer>
 </main>
 
 <!-- SETTINGS MODAL -->
@@ -1526,15 +1529,26 @@ footer {
     <div class="row" style="margin-bottom:10px">
       <h2 id="settingsModalTitle">
         <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-        Tetapan Dashboard
+        <span data-i18n="settingsTitle">Tetapan Dashboard</span>
       </h2>
-      <button type="button" class="btn-secondary btn-sm" id="closeSettings">Tutup</button>
+      <button type="button" class="btn-secondary btn-sm" id="closeSettings" data-i18n="closeBtn">Tutup</button>
     </div>
 
     <div class="setting-row">
       <div>
-        <strong>Bunyi Notifikasi Timer</strong>
-        <div class="tiny">Mainkan nada jelas apabila kiraan timer tamat.</div>
+        <strong data-i18n="settingLangTitle">Bahasa / Language</strong>
+        <div class="tiny" data-i18n="settingLangDesc">Tukar bahasa antara Bahasa Melayu dan English.</div>
+      </div>
+      <select class="select-input" id="settingLang" aria-label="Language">
+        <option value="ms">Bahasa Melayu (BM)</option>
+        <option value="en">English (EN)</option>
+      </select>
+    </div>
+
+    <div class="setting-row">
+      <div>
+        <strong data-i18n="settingSoundTitle">Bunyi Notifikasi Timer</strong>
+        <div class="tiny" data-i18n="settingSoundDesc">Mainkan nada jelas apabila kiraan timer tamat.</div>
       </div>
       <label class="switch">
         <input type="checkbox" id="settingSound">
@@ -1544,31 +1558,31 @@ footer {
 
     <div class="setting-row">
       <div>
-        <strong>Nada Notifikasi</strong>
-        <div class="tiny">Pilih gaya bunyi yang dihasilkan oleh Web Audio API.</div>
+        <strong data-i18n="settingToneTitle">Nada Notifikasi</strong>
+        <div class="tiny" data-i18n="settingToneDesc">Pilih gaya bunyi yang dihasilkan oleh Web Audio API.</div>
       </div>
       <div class="row" style="gap:6px">
-        <select class="select-input" id="settingSoundType" aria-label="Pilih nada notifikasi">
+        <select class="select-input" id="settingSoundType" aria-label="Notification tone">
           <option value="chime">Arcane Chime</option>
           <option value="gong">Golden Gong</option>
           <option value="bell">Crisp Bell</option>
         </select>
-        <button type="button" class="btn-secondary btn-sm" id="modalTestSound">Uji</button>
+        <button type="button" class="btn-secondary btn-sm" id="modalTestSound" data-i18n="testBtn">Uji</button>
       </div>
     </div>
 
     <div class="setting-row">
       <div>
-        <strong>Kelantangan Bunyi</strong>
+        <strong data-i18n="settingVolTitle">Kelantangan Bunyi</strong>
         <div class="tiny" id="settingVolumeText">70%</div>
       </div>
-      <input type="range" id="settingVolume" min="0" max="100" value="70" aria-label="Kelantangan bunyi">
+      <input type="range" id="settingVolume" min="0" max="100" value="70" aria-label="Sound volume">
     </div>
 
     <div class="setting-row">
       <div>
-        <strong>Getaran (Vibration)</strong>
-        <div class="tiny">Getarkan telefon bila timer tamat (jika disokong).</div>
+        <strong data-i18n="settingVibTitle">Getaran (Vibration)</strong>
+        <div class="tiny" data-i18n="settingVibDesc">Getarkan telefon bila timer tamat (jika disokong).</div>
       </div>
       <label class="switch">
         <input type="checkbox" id="settingVibration">
@@ -1578,10 +1592,10 @@ footer {
 
     <div class="setting-row">
       <div>
-        <strong>Tema Paparan</strong>
-        <div class="tiny">Dark Fantasy ialah tema lalai (Hitam + Emas + Ungu).</div>
+        <strong data-i18n="settingThemeTitle">Tema Paparan</strong>
+        <div class="tiny" data-i18n="settingThemeDesc">Dark Fantasy ialah tema lalai (Hitam + Emas + Ungu).</div>
       </div>
-      <select class="select-input" id="settingTheme" aria-label="Pilih tema">
+      <select class="select-input" id="settingTheme" aria-label="Display theme">
         <option value="dark-fantasy">Dark Fantasy (Default)</option>
         <option value="obsidian-gold">Obsidian Gold</option>
         <option value="arcane-slate">Arcane Slate</option>
@@ -1591,18 +1605,18 @@ footer {
     <div class="setting-row" style="flex-direction:column;align-items:stretch">
       <div class="row">
         <div>
-          <strong style="color:#FCA5A5">Reset Semua Statistik</strong>
-          <div class="tiny">Padam semua rekod mingguan, sejarah, XP dan pencapaian.</div>
+          <strong style="color:#FCA5A5" data-i18n="settingResetTitle">Reset Semua Statistik</strong>
+          <div class="tiny" data-i18n="settingResetDesc">Padam semua rekod mingguan, sejarah, XP dan pencapaian.</div>
         </div>
-        <button type="button" class="btn-danger btn-sm" id="askResetBtn">Reset Data</button>
+        <button type="button" class="btn-danger btn-sm" id="askResetBtn" data-i18n="resetDataBtn">Reset Data</button>
       </div>
       <div class="reset-confirm-box hidden" id="resetConfirmBox">
-        <div class="small" style="color:#FECACA;margin-bottom:10px">
+        <div class="small" style="color:#FECACA;margin-bottom:10px" data-i18n="resetConfirmMsg">
           Adakah anda pasti? Semua rekod senaman, sejarah minggu lepas, XP dan pencapaian akan dipadam secara kekal daripada browser ini.
         </div>
         <div class="row" style="justify-content:flex-end">
-          <button type="button" class="btn-secondary btn-sm" id="cancelResetBtn">Batal</button>
-          <button type="button" class="btn-danger btn-sm" id="confirmResetBtn">Ya, Padam Semua</button>
+          <button type="button" class="btn-secondary btn-sm" id="cancelResetBtn" data-i18n="cancelBtn">Batal</button>
+          <button type="button" class="btn-danger btn-sm" id="confirmResetBtn" data-i18n="confirmResetBtn">Ya, Padam Semua</button>
         </div>
       </div>
     </div>
@@ -1617,107 +1631,516 @@ footer {
   "use strict";
 
   // ==============================
-  // 1. EXISTING WORKOUT PLAN (PRESERVED)
+  // 0. LANGUAGE / I18N DICTIONARY (BM & EN)
+  // ==============================
+  const I18N = {
+    ms: {
+      locale: "ms-MY",
+      pageTitle: "Contz Fitness — Dark Fantasy Weekly Tracker",
+      brandSubtitle: "Dark Fantasy Weekly Tracker · Bergerak sedikit demi sedikit.",
+      navQuest: "Misi Harian",
+      navTimer: "Timer",
+      navAnalytics: "Analitik",
+      navSchedule: "Jadual",
+      navHistory: "Sejarah",
+      settingsBtn: "Tetapan",
+      profileXpNote: "XP diperoleh daripada sesi selesai yang direkodkan dan pencapaian. Hari Ahad kekal sebagai Hari Rehat untuk pemulihan badan.",
+      restFriendlyNote: "Pemulihan sama penting dengan latihan",
+      kpiDaysTitle: "Hari Minggu Ini",
+      kpiDaysSub: "Hari ditanda selesai",
+      kpiProgressTitle: "Progress Mingguan",
+      kpiProgressSub: "Sasaran konsisten mingguan",
+      kpiMinutesTitle: "Jumlah Minit",
+      kpiStreakTitle: "Streak Semasa",
+      kpiSessionsTitle: "Jumlah Sesi",
+      kpiSessionsSub: "Semua rekod terkumpul",
+      dailyQuestProgressLabel: "Kemajuan Misi Harian",
+      timerTitle: "Timer Senaman",
+      timerDesc: "Pilih tempoh aktiviti atau rehat. Bunyi notifikasi akan dimainkan sebaik sahaja kiraan tamat.",
+      minsLabel: "Minit",
+      secsLabel: "Saat",
+      pauseBtn: "Pause",
+      resetBtn: "Reset",
+      quickRestBtn: "Rehat 40s",
+      testSoundBtn: "Uji Bunyi",
+      timerCompleteBanner: "Masa tamat! Tarik nafas, rehat sekejap dan sambung hanya jika selesa.",
+      achievementsTitle: "Pencapaian (Achievements)",
+      achievementsSub: "Dibuka secara automatik berdasarkan kemajuan sebenar yang direkodkan.",
+      chartWeeklyTitle: "Penyelesaian Mingguan",
+      chartWeeklyTag: "Isnin – Ahad",
+      chartWeeklyEmptyTitle: "Belum Ada Rekod Minggu Ini",
+      chartWeeklyEmptyDesc: "Tandakan mana-mana hari selesai untuk melihat graf bar Isnin hingga Ahad.",
+      chartProgressTitle: "Progress Minggu Ini",
+      chartDistTitle: "Taburan Kategori Aktiviti",
+      chartDistTag: "Semua Rekod",
+      chartDistEmptyTitle: "Tiada Data Kategori Lagi",
+      chartDistEmptyDesc: "Selesaikan sesi pertama anda untuk melihat pecahan Full Body, Walking, Recovery & Cardio.",
+      chartHistoryTitle: "Sejarah Kemajuan Mingguan",
+      chartHistoryEmptyTitle: "Menunggu Sejarah Mingguan",
+      chartHistoryEmptyDesc: "Hanya data sebenar dipaparkan. Rekodkan aktiviti untuk mula membina graf sejarah mingguan anda.",
+      scheduleTitle: "Jadual Misi Mingguan",
+      scheduleNote: "Tanda sesuatu hari selepas aktiviti dibuat. Hari rehat juga dikira sebagai sebahagian daripada rutin.",
+      historyTitle: "Sejarah Senaman",
+      historySub: "Rekod minggu terdahulu dikekalkan secara automatik. Pilih mana-mana minggu untuk menyemak tarikh yang telah selesai.",
+      safetyTitle: "Nota Keselamatan",
+      safetyItems: [
+        "Mulakan dengan warm-up ringan selama 5 minit.",
+        "Buat gerakan perlahan dan berhenti jika sakit, pening atau sesak nafas luar biasa.",
+        "Tak perlu skipping. Berjalan atau marching di tempat ialah pilihan low-impact.",
+        "Minum air, makan secara teratur dan beri badan masa untuk pulih."
+      ],
+      footerHtml: "Data tracker disimpan pada browser/peranti ini sahaja (kunci <code>contzFitnessTrackerV1</code>). Jika clear data browser atau tukar peranti, rekod mungkin hilang.",
+      settingsTitle: "Tetapan Dashboard",
+      closeBtn: "Tutup",
+      settingLangTitle: "Bahasa / Language",
+      settingLangDesc: "Tukar bahasa antara Bahasa Melayu dan English.",
+      settingSoundTitle: "Bunyi Notifikasi Timer",
+      settingSoundDesc: "Mainkan nada jelas apabila kiraan timer tamat.",
+      settingToneTitle: "Nada Notifikasi",
+      settingToneDesc: "Pilih gaya bunyi yang dihasilkan oleh Web Audio API.",
+      testBtn: "Uji",
+      settingVolTitle: "Kelantangan Bunyi",
+      settingVibTitle: "Getaran (Vibration)",
+      settingVibDesc: "Getarkan telefon bila timer tamat (jika disokong).",
+      settingThemeTitle: "Tema Paparan",
+      settingThemeDesc: "Dark Fantasy ialah tema lalai (Hitam + Emas + Ungu).",
+      settingResetTitle: "Reset Semua Statistik",
+      settingResetDesc: "Padam semua rekod mingguan, sejarah, XP dan pencapaian.",
+      resetDataBtn: "Reset Data",
+      resetConfirmMsg: "Adakah anda pasti? Semua rekod senaman, sejarah minggu lepas, XP dan pencapaian akan dipadam secara kekal daripada browser ini.",
+      cancelBtn: "Batal",
+      confirmResetBtn: "Ya, Padam Semua",
+      // Dynamic strings
+      achievementsCount: (u, total) => `${u} / ${total} Pencapaian`,
+      progressToLevel: (lv) => `Kemajuan ke Level ${lv}`,
+      thisWeekMins: (m) => `Minggu ini: ${m} min`,
+      dayUnit: (n) => `${n} hari`,
+      bestStreak: (n) => `Rekod terbaik: ${n} hari`,
+      questTagRest: "HARI REHAT",
+      questTagToday: "MISI HARI INI",
+      questDoneText: "Misi hari ini selesai ✓",
+      questTasksText: (d, total, pct) => `${d} / ${total} tugasan (${pct}%)`,
+      taskDone: "Selesai",
+      taskPending: "Tugasan",
+      todayDoneStatus: "Hari ini sudah ditanda selesai ✓",
+      todayPendingStatus: "Belum ditanda selesai",
+      btnUndoToday: "Batalkan tanda selesai",
+      btnCompleteToday: "Tandakan hari selesai",
+      todayBadge: "Hari ini",
+      recoveryBadge: "Pemulihan",
+      doneLabel: "Selesai",
+      unlockedCount: (u, total) => `${u} / ${total} Terbuka`,
+      unlockedBadge: "Terbuka",
+      daysOfSevenTag: (n) => `${n} / 7 Hari`,
+      daysOfSevenSub: (n) => `${n} daripada 7 hari`,
+      doneChartLabel: "Selesai",
+      pendingChartLabel: "Belum",
+      remainingChartLabel: "Baki",
+      dayChartTooltipDone: (mins) => mins > 0 ? `Selesai ✓ (~${mins} min)` : "Selesai ✓ (Hari Rehat)",
+      dayChartTooltipPending: "Belum selesai",
+      doughnutTooltip: (label, raw, pct) => `${label}: ${raw} hari (${pct}%)`,
+      sessionsTooltip: (label, raw) => `${label}: ${raw} sesi`,
+      weeksRealTag: (n) => n > 0 ? `${n} Minggu Sebenar` : "Tiada Data Lagi",
+      historyLineLabel: "Penyelesaian Mingguan (%)",
+      weekPrefix: (label) => `Minggu ${label}`,
+      historyTooltip: (pct, count, mins) => `${pct}% (${count} / 7 hari · ${mins} min)`,
+      weeksRecorded: (n) => `${n} Minggu Direkod`,
+      historyEmptyTitle: "Belum Ada Rekod Sejarah",
+      historyEmptyDesc: "Apabila anda menandakan hari selesai, setiap minggu dan tarikh akan disimpan di sini secara automatik.",
+      historyDetailTitle: "Butiran Aktiviti",
+      historyDetailEmpty: "Tiada sesi direkodkan lagi. Mulakan dengan Misi Hari Ini di atas.",
+      thisWeekTag: "Minggu Ini",
+      estTimeLabel: (m) => `Anggaran masa: ${m} minit`,
+      restDayDoneBadge: "Hari Rehat ✓",
+      timerOnlyWeek: (m) => `Hanya masa timer direkodkan pada minggu ini (${m} min).`,
+      toastAchievement: (name, xp) => `Pencapaian Terbuka: ${name} (+${xp} XP)!`,
+      toastDayDone: (day, title, xp) => `${day} (${title}) ditanda selesai! +${xp} XP`,
+      toastTimerDone: "Timer tamat! Rehat sekejap dan minum air.",
+      toastTestSound: "Bunyi notifikasi dimainkan.",
+      toastSoundOn: "Bunyi timer diaktifkan.",
+      toastSoundOff: "Bunyi timer disenyapkan.",
+      toastResetDone: "Semua statistik dan sejarah telah ditetapkan semula.",
+      toastLangSwitched: "Bahasa ditukar ke Bahasa Melayu.",
+      soundOnBtn: "Bunyi: ON",
+      soundOffBtn: "Bunyi: OFF",
+      timerStateRunning: "Berjalan",
+      timerStatePaused: "Dijeda",
+      timerStateFinished: "Tamat",
+      timerStateReady: "Sedia",
+      timerBtnRunning: "Berjalan…",
+      timerBtnResume: "Sambung",
+      timerBtnStart: "Mula",
+      timerMsgInitial: "Sedia bila kau dah bersedia.",
+      timerMsgReady: "Timer sedia.",
+      timerMsgReset: "Timer ditetapkan semula.",
+      timerMsgUpdated: "Tempoh timer dikemas kini.",
+      timerMsgNeedTime: "Tetapkan masa sekurang-kurangnya 1 saat dahulu.",
+      timerMsgRunning: "Timer sedang berjalan…",
+      timerMsgPaused: "Timer dijeda. Tekan Sambung untuk teruskan.",
+      timerMsgDone: "Masa tamat. Rehat sekejap dan sambung hanya jika selesa.",
+      timerPreset20: "Preset 20 saat sedia.",
+      timerPreset30: "Preset 30 saat sedia.",
+      timerPreset40: "Preset Rehat 40 saat sedia.",
+      ach: {
+        first_workout: {
+          sub: "Latihan Pertama",
+          desc: "Selesaikan sesi senaman pertama anda.",
+          prog: (n) => `${Math.min(n, 1)} / 1 sesi`
+        },
+        three_day_streak: {
+          sub: "Konsisten 3 Hari",
+          desc: "Capai streak 3 hari berturut-turut (hari rehat Ahad tidak mematahkan streak).",
+          prog: (n) => `${Math.min(n, 3)} / 3 hari`
+        },
+        seven_day_completion: {
+          sub: "Lengkap 7 Hari",
+          desc: "Kumpul sekurang-kurangnya 7 hari rutin selesai secara keseluruhan.",
+          prog: (n) => `${Math.min(n, 7)} / 7 hari`
+        },
+        weekly_champion: {
+          sub: "Juara Mingguan",
+          desc: "Capai 100% penyelesaian (7/7 hari) dalam satu minggu penuh.",
+          progDone: "7 / 7 selesai",
+          prog: (n) => `${n} / 7 minggu ini`
+        }
+      }
+    },
+    en: {
+      locale: "en-GB",
+      pageTitle: "Contz Fitness — Dark Fantasy Weekly Tracker",
+      brandSubtitle: "Dark Fantasy Weekly Tracker · Move step by step.",
+      navQuest: "Daily Quest",
+      navTimer: "Timer",
+      navAnalytics: "Analytics",
+      navSchedule: "Schedule",
+      navHistory: "History",
+      settingsBtn: "Settings",
+      profileXpNote: "XP is earned from genuinely recorded sessions and unlocked achievements. Sunday remains a Rest Day for recovery.",
+      restFriendlyNote: "Recovery is just as important as training",
+      kpiDaysTitle: "Days This Week",
+      kpiDaysSub: "Days marked complete",
+      kpiProgressTitle: "Weekly Progress",
+      kpiProgressSub: "Weekly consistency goal",
+      kpiMinutesTitle: "Total Minutes",
+      kpiStreakTitle: "Current Streak",
+      kpiSessionsTitle: "Total Sessions",
+      kpiSessionsSub: "All recorded sessions",
+      dailyQuestProgressLabel: "Daily Quest Progress",
+      timerTitle: "Workout Timer",
+      timerDesc: "Set a duration for activity or rest. A notification tone will play as soon as the countdown ends.",
+      minsLabel: "Minutes",
+      secsLabel: "Seconds",
+      pauseBtn: "Pause",
+      resetBtn: "Reset",
+      quickRestBtn: "Rest 40s",
+      testSoundBtn: "Test Sound",
+      timerCompleteBanner: "Time's up! Catch your breath, rest briefly, and continue only if comfortable.",
+      achievementsTitle: "Achievements",
+      achievementsSub: "Unlocked automatically based on your real recorded progress.",
+      chartWeeklyTitle: "Weekly Workout Completion",
+      chartWeeklyTag: "Mon – Sun",
+      chartWeeklyEmptyTitle: "No Records This Week Yet",
+      chartWeeklyEmptyDesc: "Mark any day complete to see your Monday to Sunday bar chart.",
+      chartProgressTitle: "Weekly Progress",
+      chartDistTitle: "Activity Distribution",
+      chartDistTag: "All Records",
+      chartDistEmptyTitle: "No Category Data Yet",
+      chartDistEmptyDesc: "Complete your first session to see your Full Body, Walking, Recovery & Cardio breakdown.",
+      chartHistoryTitle: "Workout History",
+      chartHistoryEmptyTitle: "Waiting for Weekly History",
+      chartHistoryEmptyDesc: "Only actual recorded data is shown. Log activities to start building your weekly history chart.",
+      scheduleTitle: "Weekly Quest Schedule",
+      scheduleNote: "Check off each day after finishing your activity. Rest day also counts as part of your routine.",
+      historyTitle: "Workout History",
+      historySub: "Previous weeks are preserved automatically. Select any week to review completed dates.",
+      safetyTitle: "Safety Notes",
+      safetyItems: [
+        "Start with a light 5-minute warm-up.",
+        "Move slowly and stop if you feel pain, dizziness, or unusual shortness of breath.",
+        "No skipping needed. Walking or marching in place is a great low-impact option.",
+        "Drink water, eat regularly, and give your body time to recover."
+      ],
+      footerHtml: "Tracker data is stored locally in this browser/device only (key <code>contzFitnessTrackerV1</code>). Clearing browser data or switching devices may remove local records.",
+      settingsTitle: "Dashboard Settings",
+      closeBtn: "Close",
+      settingLangTitle: "Language / Bahasa",
+      settingLangDesc: "Switch between Bahasa Melayu and English.",
+      settingSoundTitle: "Timer Notification Sound",
+      settingSoundDesc: "Play a clear tone when the timer countdown reaches zero.",
+      settingToneTitle: "Notification Tone",
+      settingToneDesc: "Choose the sound style generated via Web Audio API.",
+      testBtn: "Test",
+      settingVolTitle: "Sound Volume",
+      settingVibTitle: "Vibration",
+      settingVibDesc: "Vibrate device when timer completes (where supported).",
+      settingThemeTitle: "Display Theme",
+      settingThemeDesc: "Dark Fantasy is the default theme (Black + Gold + Mystic Purple).",
+      settingResetTitle: "Reset All Statistics",
+      settingResetDesc: "Permanently delete all weekly records, history, XP, and achievements.",
+      resetDataBtn: "Reset Data",
+      resetConfirmMsg: "Are you sure? All workout records, past weeks' history, XP, and achievements will be permanently cleared from this browser.",
+      cancelBtn: "Cancel",
+      confirmResetBtn: "Yes, Reset All",
+      // Dynamic strings
+      achievementsCount: (u, total) => `${u} / ${total} Achievements`,
+      progressToLevel: (lv) => `Progress to Level ${lv}`,
+      thisWeekMins: (m) => `This week: ${m} min`,
+      dayUnit: (n) => `${n} ${n === 1 ? "day" : "days"}`,
+      bestStreak: (n) => `Best streak: ${n} ${n === 1 ? "day" : "days"}`,
+      questTagRest: "REST DAY",
+      questTagToday: "DAILY QUEST",
+      questDoneText: "Today's quest completed ✓",
+      questTasksText: (d, total, pct) => `${d} / ${total} tasks (${pct}%)`,
+      taskDone: "Done",
+      taskPending: "Task",
+      todayDoneStatus: "Marked complete for today ✓",
+      todayPendingStatus: "Not completed yet",
+      btnUndoToday: "Undo completion",
+      btnCompleteToday: "Mark day complete",
+      todayBadge: "Today",
+      recoveryBadge: "Recovery",
+      doneLabel: "Done",
+      unlockedCount: (u, total) => `${u} / ${total} Unlocked`,
+      unlockedBadge: "Unlocked",
+      daysOfSevenTag: (n) => `${n} / 7 Days`,
+      daysOfSevenSub: (n) => `${n} of 7 days`,
+      doneChartLabel: "Done",
+      pendingChartLabel: "Pending",
+      remainingChartLabel: "Remaining",
+      dayChartTooltipDone: (mins) => mins > 0 ? `Completed ✓ (~${mins} min)` : "Completed ✓ (Rest Day)",
+      dayChartTooltipPending: "Not completed",
+      doughnutTooltip: (label, raw, pct) => `${label}: ${raw} ${raw === 1 ? "day" : "days"} (${pct}%)`,
+      sessionsTooltip: (label, raw) => `${label}: ${raw} ${raw === 1 ? "session" : "sessions"}`,
+      weeksRealTag: (n) => n > 0 ? `${n} Recorded ${n === 1 ? "Week" : "Weeks"}` : "No Data Yet",
+      historyLineLabel: "Weekly Completion (%)",
+      weekPrefix: (label) => `Week of ${label}`,
+      historyTooltip: (pct, count, mins) => `${pct}% (${count} / 7 days · ${mins} min)`,
+      weeksRecorded: (n) => `${n} ${n === 1 ? "Week" : "Weeks"} Recorded`,
+      historyEmptyTitle: "No History Recorded Yet",
+      historyEmptyDesc: "Whenever you mark days complete, every week and date will be saved here automatically.",
+      historyDetailTitle: "Activity Details",
+      historyDetailEmpty: "No sessions recorded yet. Start with Today's Quest above.",
+      thisWeekTag: "This Week",
+      estTimeLabel: (m) => `Estimated time: ${m} min`,
+      restDayDoneBadge: "Rest Day ✓",
+      timerOnlyWeek: (m) => `Only timer sessions were logged this week (${m} min).`,
+      toastAchievement: (name, xp) => `Achievement Unlocked: ${name} (+${xp} XP)!`,
+      toastDayDone: (day, title, xp) => `${day} (${title}) marked complete! +${xp} XP`,
+      toastTimerDone: "Time's up! Rest briefly and hydrate.",
+      toastTestSound: "Notification sound played.",
+      toastSoundOn: "Timer sound enabled.",
+      toastSoundOff: "Timer sound muted.",
+      toastResetDone: "All statistics and history have been reset.",
+      toastLangSwitched: "Language switched to English.",
+      soundOnBtn: "Sound: ON",
+      soundOffBtn: "Sound: OFF",
+      timerStateRunning: "Running",
+      timerStatePaused: "Paused",
+      timerStateFinished: "Finished",
+      timerStateReady: "Ready",
+      timerBtnRunning: "Running…",
+      timerBtnResume: "Resume",
+      timerBtnStart: "Start",
+      timerMsgInitial: "Ready whenever you are.",
+      timerMsgReady: "Timer ready.",
+      timerMsgReset: "Timer reset.",
+      timerMsgUpdated: "Timer duration updated.",
+      timerMsgNeedTime: "Please set at least 1 second first.",
+      timerMsgRunning: "Timer running…",
+      timerMsgPaused: "Timer paused. Press Resume to continue.",
+      timerMsgDone: "Time's up. Rest briefly and continue only if comfortable.",
+      timerPreset20: "20-second preset ready.",
+      timerPreset30: "30-second preset ready.",
+      timerPreset40: "40-second rest preset ready.",
+      ach: {
+        first_workout: {
+          sub: "Beginner Milestone",
+          desc: "Complete your very first recorded workout session.",
+          prog: (n) => `${Math.min(n, 1)} / 1 session`
+        },
+        three_day_streak: {
+          sub: "3-Day Consistency",
+          desc: "Reach a 3-day streak (taking Sunday Rest Day never breaks your streak).",
+          prog: (n) => `${Math.min(n, 3)} / 3 days`
+        },
+        seven_day_completion: {
+          sub: "7 Days Completed",
+          desc: "Complete at least 7 total routine days across your journey.",
+          prog: (n) => `${Math.min(n, 7)} / 7 days`
+        },
+        weekly_champion: {
+          sub: "Full Week Mastery",
+          desc: "Achieve 100% completion (7/7 days) in any single week.",
+          progDone: "7 / 7 completed",
+          prog: (n) => `${n} / 7 this week`
+        }
+      }
+    }
+  };
+
+  function getLang() {
+    return store && store.settings && store.settings.lang === "en" ? "en" : "ms";
+  }
+
+  function t() {
+    return I18N[getLang()];
+  }
+
+  // ==============================
+  // 1. EXISTING WORKOUT PLAN (PRESERVED WITH BM + EN)
   // ==============================
   const plan = [
     {
       name: "Isnin",
       short: "Isn",
+      enName: "Monday",
+      enShort: "Mon",
       title: "Full Body Beginner",
       category: "Full Body Beginner",
       estMinutes: 15,
       xp: 25,
       isRest: false,
       desc: "Satu pusingan dahulu; rehat bila perlu.",
+      enDesc: "Start with one round first; rest whenever needed.",
       items: [
         "Wall push-up — 8 hingga 10 kali",
         "Chair squat — 8 hingga 10 kali",
         "Marching in place — 1 minit"
+      ],
+      enItems: [
+        "Wall push-up — 8 to 10 reps",
+        "Chair squat — 8 to 10 reps",
+        "Marching in place — 1 minute"
       ]
     },
     {
       name: "Selasa",
       short: "Sel",
+      enName: "Tuesday",
+      enShort: "Tue",
       title: "Walking Day",
       category: "Walking Day",
       estMinutes: 18,
       xp: 25,
       isRest: false,
       desc: "Berjalan santai pada kadar yang selesa.",
+      enDesc: "Take a relaxed walk at a comfortable pace.",
       items: [
         "Berjalan — 15 hingga 20 minit"
+      ],
+      enItems: [
+        "Walking — 15 to 20 minutes"
       ]
     },
     {
       name: "Rabu",
       short: "Rab",
+      enName: "Wednesday",
+      enShort: "Wed",
       title: "Active Recovery",
       category: "Active Recovery",
       estMinutes: 12,
       xp: 20,
       isRest: false,
       desc: "Hari ringan untuk kekal bergerak dan pulih.",
+      enDesc: "Light day to stay gently active and recover.",
       items: [
         "Regangan ringan — 5 minit",
         "Berjalan santai — 5 hingga 10 minit"
+      ],
+      enItems: [
+        "Light stretching — 5 minutes",
+        "Easy walk — 5 to 10 minutes"
       ]
     },
     {
       name: "Khamis",
       short: "Kha",
+      enName: "Thursday",
+      enShort: "Thu",
       title: "Full Body Beginner",
       category: "Full Body Beginner",
       estMinutes: 15,
       xp: 25,
       isRest: false,
       desc: "Satu pusingan dahulu; utamakan teknik yang selesa.",
+      enDesc: "One round first; focus on comfortable form.",
       items: [
         "Wall push-up — 8 hingga 10 kali",
         "Chair squat — 8 hingga 10 kali",
         "Glute bridge — 8 hingga 10 kali"
+      ],
+      enItems: [
+        "Wall push-up — 8 to 10 reps",
+        "Chair squat — 8 to 10 reps",
+        "Glute bridge — 8 to 10 reps"
       ]
     },
     {
       name: "Jumaat",
       short: "Jum",
+      enName: "Friday",
+      enShort: "Fri",
       title: "Walking Day",
       category: "Walking Day",
       estMinutes: 18,
       xp: 25,
       isRest: false,
       desc: "Berjalan santai; boleh pecahkan kepada sesi pendek.",
+      enDesc: "Easy walk; feel free to split into shorter sessions.",
       items: [
         "Berjalan — 15 hingga 20 minit"
+      ],
+      enItems: [
+        "Walking — 15 to 20 minutes"
       ]
     },
     {
       name: "Sabtu",
       short: "Sab",
+      enName: "Saturday",
+      enShort: "Sat",
       title: "Fun Cardio",
       category: "Fun Cardio",
       estMinutes: 12,
       xp: 25,
       isRest: false,
       desc: "Pilih aktiviti ringan yang kau suka.",
+      enDesc: "Pick any light, enjoyable movement you like.",
       items: [
         "Berjalan atau menari — 10 hingga 15 minit"
+      ],
+      enItems: [
+        "Walking or dancing — 10 to 15 minutes"
       ]
     },
     {
       name: "Ahad",
       short: "Ahd",
+      enName: "Sunday",
+      enShort: "Sun",
       title: "Rest Day",
       category: "Rest Day",
       estMinutes: 0,
       xp: 15,
       isRest: true,
       desc: "Rehat dan pulihkan badan. Tak perlu senaman formal.",
+      enDesc: "Rest and let your body recover. No formal workout needed.",
       items: [
         "Rehat",
         "Jika mahu, berjalan santai sekejap"
+      ],
+      enItems: [
+        "Rest",
+        "Optional short relaxed walk if you feel like it"
       ]
     }
   ];
+
+  function pDayName(p) { return getLang() === "en" ? p.enName : p.name; }
+  function pDayShort(p) { return getLang() === "en" ? p.enShort : p.short; }
+  function pDesc(p) { return getLang() === "en" ? p.enDesc : p.desc; }
+  function pItems(p) { return getLang() === "en" ? p.enItems : p.items; }
 
   // ==============================
   // 2. DATE UTILITIES (LOCAL TIMEZONE SAFE)
@@ -1747,11 +2170,11 @@ footer {
   }
 
   function dateShortText(d) {
-    return d.toLocaleDateString("ms-MY", { day: "numeric", month: "short" });
+    return d.toLocaleDateString(t().locale, { day: "numeric", month: "short" });
   }
 
   function dateFullText(d) {
-    return d.toLocaleDateString("ms-MY", {
+    return d.toLocaleDateString(t().locale, {
       weekday: "long",
       day: "numeric",
       month: "long",
@@ -1773,6 +2196,7 @@ footer {
   const storageKey = "contzFitnessTrackerV1";
 
   const defaultSettings = {
+    lang: "ms",
     soundEnabled: true,
     soundType: "chime",
     volume: 0.7,
@@ -2038,14 +2462,15 @@ footer {
     if (currentStreak > bestStreak) bestStreak = currentStreak;
 
     // Achievements based strictly on real progress
+    const tr = t();
     const achievements = [
       {
         id: "first_workout",
         name: "First Workout",
-        msName: "Latihan Pertama",
-        desc: "Selesaikan sesi senaman pertama anda.",
+        subName: tr.ach.first_workout.sub,
+        desc: tr.ach.first_workout.desc,
         unlocked: totalSessions >= 1,
-        progressText: `${Math.min(totalSessions, 1)} / 1 sesi`,
+        progressText: tr.ach.first_workout.prog(totalSessions),
         pct: Math.min(100, (totalSessions / 1) * 100),
         xpBonus: 25,
         icon: "sword"
@@ -2053,10 +2478,10 @@ footer {
       {
         id: "three_day_streak",
         name: "Three-Day Streak",
-        msName: "Konsisten 3 Hari",
-        desc: "Capai streak 3 hari berturut-turut (hari rehat Ahad tidak mematahkan streak).",
+        subName: tr.ach.three_day_streak.sub,
+        desc: tr.ach.three_day_streak.desc,
         unlocked: bestStreak >= 3,
-        progressText: `${Math.min(bestStreak, 3)} / 3 hari`,
+        progressText: tr.ach.three_day_streak.prog(bestStreak),
         pct: Math.min(100, (bestStreak / 3) * 100),
         xpBonus: 35,
         icon: "flame"
@@ -2064,10 +2489,10 @@ footer {
       {
         id: "seven_day_completion",
         name: "Seven-Day Completion",
-        msName: "Lengkap 7 Hari",
-        desc: "Kumpul sekurang-kurangnya 7 hari rutin selesai secara keseluruhan.",
+        subName: tr.ach.seven_day_completion.sub,
+        desc: tr.ach.seven_day_completion.desc,
         unlocked: totalSessions >= 7,
-        progressText: `${Math.min(totalSessions, 7)} / 7 hari`,
+        progressText: tr.ach.seven_day_completion.prog(totalSessions),
         pct: Math.min(100, (totalSessions / 7) * 100),
         xpBonus: 50,
         icon: "shield"
@@ -2075,10 +2500,10 @@ footer {
       {
         id: "weekly_champion",
         name: "Weekly Champion",
-        msName: "Juara Mingguan",
-        desc: "Capai 100% penyelesaian (7/7 hari) dalam satu minggu penuh.",
+        subName: tr.ach.weekly_champion.sub,
+        desc: tr.ach.weekly_champion.desc,
         unlocked: anyFullWeek,
-        progressText: anyFullWeek ? "7 / 7 selesai" : `${thisWeekCount} / 7 minggu ini`,
+        progressText: anyFullWeek ? tr.ach.weekly_champion.progDone : tr.ach.weekly_champion.prog(thisWeekCount),
         pct: anyFullWeek ? 100 : Math.min(100, (thisWeekCount / 7) * 100),
         xpBonus: 60,
         icon: "crown"
@@ -2220,13 +2645,14 @@ footer {
     }
 
     const currentWeek = store.weeks[currentWeekKey] || createEmptyWeek();
+    const tr = t();
 
     // 1. Weekly Bar Chart (Mon - Sun)
     const weeklyBarEmpty = document.getElementById("weeklyBarEmpty");
     const hasWeekData = metrics.thisWeekCount > 0;
     weeklyBarEmpty.classList.toggle("hidden", hasWeekData);
 
-    const barLabels = plan.map((p) => p.short);
+    const barLabels = plan.map((p) => pDayShort(p));
     const barValues = plan.map((_, i) => (currentWeek.days && currentWeek.days[i] ? 1 : 0));
     const barColors = plan.map((_, i) => {
       const done = !!(currentWeek.days && currentWeek.days[i]);
@@ -2265,13 +2691,12 @@ footer {
             callbacks: {
               title: (items) => {
                 const idx = items[0].dataIndex;
-                return `${plan[idx].name} — ${plan[idx].title}`;
+                return `${pDayName(plan[idx])} — ${plan[idx].title}`;
               },
               label: (item) => {
                 const idx = item.dataIndex;
                 const done = item.raw === 1;
-                const mins = plan[idx].estMinutes > 0 ? ` (~${plan[idx].estMinutes} min)` : " (Hari Rehat)";
-                return done ? `Selesai ✓${mins}` : "Belum selesai";
+                return done ? tr.dayChartTooltipDone(plan[idx].estMinutes) : tr.dayChartTooltipPending;
               }
             }
           }
@@ -2287,7 +2712,7 @@ footer {
             ticks: {
               stepSize: 1,
               color: "#A1A1AA",
-              callback: (v) => (v === 1 ? "Selesai" : "Belum")
+              callback: (v) => (v === 1 ? tr.doneChartLabel : tr.pendingChartLabel)
             },
             grid: { color: "rgba(255, 255, 255, 0.06)" }
           }
@@ -2296,15 +2721,15 @@ footer {
     });
 
     // 2. Weekly Progress Doughnut
-    document.getElementById("progressChartTag").textContent = `${metrics.thisWeekCount} / 7 Hari`;
+    document.getElementById("progressChartTag").textContent = tr.daysOfSevenTag(metrics.thisWeekCount);
     document.getElementById("progressCenterPct").textContent = `${metrics.thisWeekPct}%`;
-    document.getElementById("progressCenterSub").textContent = `${metrics.thisWeekCount} daripada 7 hari`;
+    document.getElementById("progressCenterSub").textContent = tr.daysOfSevenSub(metrics.thisWeekCount);
 
     if (charts.weeklyProgress) charts.weeklyProgress.destroy();
     charts.weeklyProgress = new Chart(document.getElementById("weeklyProgressChart"), {
       type: "doughnut",
       data: {
-        labels: ["Selesai", "Baki"],
+        labels: [tr.doneChartLabel, tr.remainingChartLabel],
         datasets: [{
           data: [metrics.thisWeekCount, Math.max(0, 7 - metrics.thisWeekCount)],
           backgroundColor: ["#FFD700", "rgba(255, 255, 255, 0.07)"],
@@ -2322,7 +2747,7 @@ footer {
           tooltip: {
             ...chartTooltipStyle(),
             callbacks: {
-              label: (item) => `${item.label}: ${item.raw} hari (${Math.round((item.raw / 7) * 100)}%)`
+              label: (item) => tr.doughnutTooltip(item.label, item.raw, Math.round((item.raw / 7) * 100))
             }
           }
         }
@@ -2368,7 +2793,7 @@ footer {
             ...chartTooltipStyle(),
             enabled: hasCategories,
             callbacks: {
-              label: (item) => `${item.label}: ${item.raw} sesi`
+              label: (item) => tr.sessionsTooltip(item.label, item.raw)
             }
           }
         }
@@ -2379,8 +2804,7 @@ footer {
     const recordedWeeks = metrics.weeklySummaries.filter((w) => w.count > 0);
     const hasHistory = recordedWeeks.length > 0;
     document.getElementById("historyLineEmpty").classList.toggle("hidden", hasHistory);
-    document.getElementById("historyChartTag").textContent =
-      recordedWeeks.length > 0 ? `${recordedWeeks.length} Minggu Sebenar` : "Tiada Data Lagi";
+    document.getElementById("historyChartTag").textContent = tr.weeksRealTag(recordedWeeks.length);
 
     if (charts.historyLine) charts.historyLine.destroy();
     charts.historyLine = new Chart(document.getElementById("historyLineChart"), {
@@ -2388,7 +2812,7 @@ footer {
       data: {
         labels: recordedWeeks.map((w) => w.shortLabel),
         datasets: [{
-          label: "Penyelesaian Mingguan (%)",
+          label: tr.historyLineLabel,
           data: recordedWeeks.map((w) => w.pct),
           borderColor: "#FFD700",
           backgroundColor: "rgba(255, 215, 0, 0.14)",
@@ -2411,11 +2835,11 @@ footer {
             callbacks: {
               title: (items) => {
                 const w = recordedWeeks[items[0].dataIndex];
-                return w ? `Minggu ${w.label}` : "";
+                return w ? tr.weekPrefix(w.label) : "";
               },
               label: (item) => {
                 const w = recordedWeeks[item.dataIndex];
-                return `${w.pct}% (${w.count} / 7 hari · ${w.minutes} min)`;
+                return tr.historyTooltip(w.pct, w.count, w.minutes);
               }
             }
           }
@@ -2443,10 +2867,31 @@ footer {
   // ==============================
   // 9. RENDER UI SECTIONS
   // ==============================
+  function applyStaticTranslations() {
+    const tr = t();
+    document.documentElement.setAttribute("lang", getLang());
+    if (document.title !== undefined) document.title = tr.pageTitle;
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (key && typeof tr[key] === "string") {
+        el.textContent = tr[key];
+      }
+    });
+    const safetyEl = document.getElementById("safetyList");
+    if (safetyEl) {
+      safetyEl.innerHTML = tr.safetyItems.map((item) => `<li>${item}</li>`).join("");
+    }
+    const footerEl = document.getElementById("footerNote");
+    if (footerEl) {
+      footerEl.innerHTML = tr.footerHtml;
+    }
+  }
+
   function renderHistory(metrics) {
+    const tr = t();
     const weeksDesc = [...metrics.weeklySummaries].reverse();
     const recordedNonEmpty = weeksDesc.filter((w) => w.count > 0 || w.minutes > 0);
-    document.getElementById("historyWeekCount").textContent = `${recordedNonEmpty.length} Minggu Direkod`;
+    document.getElementById("historyWeekCount").textContent = tr.weeksRecorded(recordedNonEmpty.length);
 
     const listEl = document.getElementById("historyWeeksList");
     const detailEl = document.getElementById("historyDetailBox");
@@ -2454,12 +2899,12 @@ footer {
     if (recordedNonEmpty.length === 0) {
       listEl.innerHTML = `
         <div class="history-log-box" style="text-align:center;padding:24px 16px">
-          <strong style="font-family:var(--font-display);color:var(--gold)">Belum Ada Rekod Sejarah</strong>
-          <p class="small" style="margin:6px 0 0">Apabila anda menandakan hari selesai, setiap minggu dan tarikh akan disimpan di sini secara automatik.</p>
+          <strong style="font-family:var(--font-display);color:var(--gold)">${tr.historyEmptyTitle}</strong>
+          <p class="small" style="margin:6px 0 0">${tr.historyEmptyDesc}</p>
         </div>`;
       detailEl.innerHTML = `
-        <h3 style="margin-bottom:6px">Butiran Aktiviti</h3>
-        <p class="small" style="margin:0">Tiada sesi direkodkan lagi. Mulakan dengan Misi Hari Ini di atas.</p>`;
+        <h3 style="margin-bottom:6px">${tr.historyDetailTitle}</h3>
+        <p class="small" style="margin:0">${tr.historyDetailEmpty}</p>`;
       return;
     }
 
@@ -2470,17 +2915,17 @@ footer {
     listEl.innerHTML = recordedNonEmpty.map((w) => {
       const isCurrent = w.weekKey === currentWeekKey;
       const isActive = w.weekKey === selectedHistoryWeek;
-      const pills = plan.map((p, i) => `<div class="week-pill ${w.days[i] ? "done" : ""}" title="${p.name}: ${w.days[i] ? "Selesai" : "Belum"}">${p.short}</div>`).join("");
+      const pills = plan.map((p, i) => `<div class="week-pill ${w.days[i] ? "done" : ""}" title="${pDayName(p)}: ${w.days[i] ? tr.doneChartLabel : tr.pendingChartLabel}">${pDayShort(p)}</div>`).join("");
       return `
         <div class="history-week-item ${isActive ? "active" : ""}" data-history-week="${w.weekKey}" role="button" tabindex="0">
           <div class="row">
             <div>
               <strong>${w.label}</strong>
-              ${isCurrent ? '<span class="tag" style="margin-left:6px">Minggu Ini</span>' : ""}
+              ${isCurrent ? `<span class="tag" style="margin-left:6px">${tr.thisWeekTag}</span>` : ""}
             </div>
             <span class="tag ${w.pct === 100 ? "tag-green" : "tag-purple"}">${w.count} / 7 (${w.pct}%)</span>
           </div>
-          <div class="tiny" style="margin-top:4px">Anggaran masa: ${w.minutes} minit</div>
+          <div class="tiny" style="margin-top:4px">${tr.estTimeLabel(w.minutes)}</div>
           <div class="week-pills">${pills}</div>
         </div>`;
     }).join("");
@@ -2507,7 +2952,7 @@ footer {
         const dKey = (activeRaw.completedDates && activeRaw.completedDates[i]) || toLocalDateKey(addDays(activeSummary.mondayDate, i));
         const dObj = parseLocalDateKey(dKey);
         completedRows.push({
-          dateText: dObj.toLocaleDateString("ms-MY", { weekday: "short", day: "numeric", month: "short", year: "numeric" }),
+          dateText: dObj.toLocaleDateString(tr.locale, { weekday: "short", day: "numeric", month: "short", year: "numeric" }),
           title: plan[i].title,
           minutes: plan[i].estMinutes,
           isRest: plan[i].isRest
@@ -2517,7 +2962,7 @@ footer {
 
     detailEl.innerHTML = `
       <div class="row" style="margin-bottom:10px">
-        <h3>Minggu ${activeSummary.label}</h3>
+        <h3>${tr.weekPrefix(activeSummary.label)}</h3>
         <span class="tag">${activeSummary.pct}%</span>
       </div>
       ${completedRows.length > 0
@@ -2527,14 +2972,16 @@ footer {
               <div style="font-weight:600">${r.title}</div>
               <div class="tiny">${r.dateText}</div>
             </div>
-            <span class="tag ${r.isRest ? "tag-muted" : "tag-green"}">${r.isRest ? "Hari Rehat ✓" : `${r.minutes} min ✓`}</span>
+            <span class="tag ${r.isRest ? "tag-muted" : "tag-green"}">${r.isRest ? tr.restDayDoneBadge : `${r.minutes} min ✓`}</span>
           </div>`).join("")
-        : `<p class="small">Hanya masa timer direkodkan pada minggu ini (${activeSummary.minutes} min).</p>`
+        : `<p class="small">${tr.timerOnlyWeek(activeSummary.minutes)}</p>`
       }
     `;
   }
 
   function render() {
+    applyStaticTranslations();
+    const tr = t();
     const metrics = computeMetrics();
     const currentWeek = store.weeks[currentWeekKey];
     const weekLabel = `${dateShortText(monday)} – ${dateShortText(addDays(monday, 6))}`;
@@ -2542,7 +2989,7 @@ footer {
     // Check newly unlocked achievements
     metrics.achievements.forEach((a) => {
       if (a.unlocked && !prevUnlockedIds.has(a.id)) {
-        showToast(`Pencapaian Terbuka: ${a.name} (+${a.xpBonus} XP)!`, "purple");
+        showToast(tr.toastAchievement(a.name, a.xpBonus), "purple");
       }
     });
     prevUnlockedIds = new Set(metrics.achievements.filter((a) => a.unlocked).map((a) => a.id));
@@ -2551,8 +2998,8 @@ footer {
     document.getElementById("profileLevel").textContent = metrics.level;
     document.getElementById("profileRank").textContent = metrics.rankTitle;
     document.getElementById("profileXpTotal").textContent = `${metrics.totalXp} XP`;
-    document.getElementById("profileAchievementCount").textContent = `${metrics.unlockedCount} / ${metrics.achievements.length} Pencapaian`;
-    document.getElementById("xpLevelLabel").textContent = `Kemajuan ke Level ${metrics.level + 1}`;
+    document.getElementById("profileAchievementCount").textContent = tr.achievementsCount(metrics.unlockedCount, metrics.achievements.length);
+    document.getElementById("xpLevelLabel").textContent = tr.progressToLevel(metrics.level + 1);
     document.getElementById("xpFraction").textContent = `${metrics.xpIntoLevel} / ${metrics.xpNeededForNext} XP`;
     document.getElementById("xpBar").style.width = `${metrics.xpPct}%`;
     document.getElementById("headerWeekRange").textContent = weekLabel;
@@ -2566,11 +3013,11 @@ footer {
     document.getElementById("weekBar").style.width = `${metrics.thisWeekPct}%`;
 
     animateCounter(document.getElementById("minutesStat"), metrics.totalMinutes, (v) => `${v} min`);
-    document.getElementById("minutesSub").textContent = `Minggu ini: ${metrics.thisWeekMinutes} min`;
+    document.getElementById("minutesSub").textContent = tr.thisWeekMins(metrics.thisWeekMinutes);
     document.getElementById("minutesBar").style.width = `${Math.min(100, Math.round((metrics.thisWeekMinutes / 90) * 100))}%`;
 
-    animateCounter(document.getElementById("streakStat"), metrics.currentStreak, (v) => `${v} hari`);
-    document.getElementById("streakSub").textContent = `Rekod terbaik: ${metrics.bestStreak} hari`;
+    animateCounter(document.getElementById("streakStat"), metrics.currentStreak, (v) => tr.dayUnit(v));
+    document.getElementById("streakSub").textContent = tr.bestStreak(metrics.bestStreak);
     document.getElementById("streakBar").style.width = `${Math.min(100, Math.round((metrics.currentStreak / 7) * 100))}%`;
 
     animateCounter(document.getElementById("totalSessionsStat"), metrics.totalSessions, (v) => String(v));
@@ -2579,22 +3026,23 @@ footer {
     // Daily Quest
     document.getElementById("todayDate").textContent = dateFullText(now);
     document.getElementById("todayTitle").textContent = todayPlan.title;
-    document.getElementById("todayDescription").textContent = todayPlan.desc;
+    document.getElementById("todayDescription").textContent = pDesc(todayPlan);
     document.getElementById("todayXpTag").textContent = `+${todayPlan.xp} XP`;
-    document.getElementById("todayTag").textContent = todayPlan.isRest ? "HARI REHAT" : "MISI HARI INI";
+    document.getElementById("todayTag").textContent = todayPlan.isRest ? tr.questTagRest : tr.questTagToday;
 
     if (!currentWeek.exercises) currentWeek.exercises = {};
     if (!currentWeek.exercises[dayIndex]) currentWeek.exercises[dayIndex] = {};
     const exState = currentWeek.exercises[dayIndex];
     const doneToday = !!(currentWeek.days && currentWeek.days[dayIndex]);
+    const todayItems = pItems(todayPlan);
 
-    const exDoneCount = todayPlan.items.filter((_, idx) => !!exState[idx]).length;
-    const exPct = doneToday ? 100 : Math.round((exDoneCount / todayPlan.items.length) * 100);
+    const exDoneCount = todayItems.filter((_, idx) => !!exState[idx]).length;
+    const exPct = doneToday ? 100 : Math.round((exDoneCount / todayItems.length) * 100);
     document.getElementById("dailyQuestProgressText").textContent =
-      doneToday ? "Misi hari ini selesai ✓" : `${exDoneCount} / ${todayPlan.items.length} tugasan (${exPct}%)`;
+      doneToday ? tr.questDoneText : tr.questTasksText(exDoneCount, todayItems.length, exPct);
     document.getElementById("dailyQuestBar").style.width = `${exPct}%`;
 
-    document.getElementById("todayExercises").innerHTML = todayPlan.items.map((item, idx) => {
+    document.getElementById("todayExercises").innerHTML = todayItems.map((item, idx) => {
       const checked = !!exState[idx];
       return `
         <label class="exercise-item ${checked ? "checked" : ""}">
@@ -2602,7 +3050,7 @@ footer {
             <input type="checkbox" data-ex-idx="${idx}" ${checked ? "checked" : ""}>
             <span class="exercise-text">${item}</span>
           </span>
-          <span class="tiny">${checked ? "Selesai" : "Tugasan"}</span>
+          <span class="tiny">${checked ? tr.taskDone : tr.taskPending}</span>
         </label>`;
     }).join("");
 
@@ -2616,10 +3064,10 @@ footer {
     });
 
     document.getElementById("todayStatus").textContent = doneToday
-      ? "Hari ini sudah ditanda selesai ✓"
-      : "Belum ditanda selesai";
+      ? tr.todayDoneStatus
+      : tr.todayPendingStatus;
     const completeBtn = document.getElementById("completeToday");
-    completeBtn.textContent = doneToday ? "Batalkan tanda selesai" : "Tandakan hari selesai";
+    completeBtn.textContent = doneToday ? tr.btnUndoToday : tr.btnCompleteToday;
     completeBtn.className = doneToday ? "btn-secondary" : "btn-primary";
 
     // Weekly Schedule
@@ -2630,16 +3078,16 @@ footer {
         <div class="day-row ${isToday ? "today" : ""} ${done ? "done" : ""}">
           <div class="day-info">
             <div class="day-meta">
-              <h3>${p.name}</h3>
-              ${isToday ? '<span class="tag">Hari ini</span>' : ""}
-              <span class="tag tag-muted">${p.isRest ? "Pemulihan" : `~${p.estMinutes} min`}</span>
+              <h3>${pDayName(p)}</h3>
+              ${isToday ? `<span class="tag">${tr.todayBadge}</span>` : ""}
+              <span class="tag tag-muted">${p.isRest ? tr.recoveryBadge : `~${p.estMinutes} min`}</span>
             </div>
             <div style="font-weight:600;font-size:14px">${p.title}</div>
-            <div class="small">${p.items.join(" · ")}</div>
+            <div class="small">${pItems(p).join(" · ")}</div>
           </div>
           <label class="day-check-label">
             <input type="checkbox" data-day="${i}" ${done ? "checked" : ""}>
-            <span>Selesai</span>
+            <span>${tr.doneLabel}</span>
           </label>
         </div>`;
     }).join("");
@@ -2652,16 +3100,16 @@ footer {
     });
 
     // Achievements Grid
-    document.getElementById("achievementsSummaryTag").textContent = `${metrics.unlockedCount} / ${metrics.achievements.length} Terbuka`;
+    document.getElementById("achievementsSummaryTag").textContent = tr.unlockedCount(metrics.unlockedCount, metrics.achievements.length);
     document.getElementById("achievementsGrid").innerHTML = metrics.achievements.map((a) => `
       <div class="badge-card ${a.unlocked ? "unlocked" : "locked"}">
         <div class="badge-top">
           <div class="badge-icon-box">${getBadgeSvg(a.icon)}</div>
-          <span class="tag ${a.unlocked ? "tag-green" : "tag-muted"}">${a.unlocked ? "Terbuka" : `+${a.xpBonus} XP`}</span>
+          <span class="tag ${a.unlocked ? "tag-green" : "tag-muted"}">${a.unlocked ? tr.unlockedBadge : `+${a.xpBonus} XP`}</span>
         </div>
         <div>
           <h3>${a.name}</h3>
-          <div class="tiny" style="color:var(--gold);margin-top:1px">${a.msName}</div>
+          <div class="tiny" style="color:var(--gold);margin-top:1px">${a.subName}</div>
         </div>
         <div class="tiny">${a.desc}</div>
         <div style="margin-top:auto">
@@ -2691,7 +3139,7 @@ footer {
         if (!currentWeek.exercises[dayIndex]) currentWeek.exercises[dayIndex] = {};
         plan[dIdx].items.forEach((_, idx) => { currentWeek.exercises[dayIndex][idx] = true; });
       }
-      showToast(`${plan[dIdx].name} (${plan[dIdx].title}) ditanda selesai! +${plan[dIdx].xp} XP`);
+      showToast(t().toastDayDone(pDayName(plan[dIdx]), plan[dIdx].title, plan[dIdx].xp));
     } else {
       delete currentWeek.days[dIdx];
       delete currentWeek.completedDates[dIdx];
@@ -2819,7 +3267,10 @@ footer {
     return m * 60 + s;
   }
 
+  let timerMsgKey = "timerMsgInitial";
+
   function updateTimerDisplay() {
+    const tr = t();
     const safeRem = Math.max(0, Math.ceil(remaining));
     const mm = String(Math.floor(safeRem / 60)).padStart(2, "0");
     const ss = String(safeRem % 60).padStart(2, "0");
@@ -2833,25 +3284,29 @@ footer {
     timerCardEl.classList.toggle("ending", timerStatus === "running" && remaining <= 5 && remaining > 0);
 
     if (timerStatus === "running") {
-      timerStatePill.textContent = "Berjalan";
-      startBtn.textContent = "Berjalan…";
+      timerStatePill.textContent = tr.timerStateRunning;
+      startBtn.textContent = tr.timerBtnRunning;
       startBtn.disabled = true;
       pauseBtn.disabled = false;
     } else if (timerStatus === "paused") {
-      timerStatePill.textContent = "Dijeda";
-      startBtn.textContent = "Sambung";
+      timerStatePill.textContent = tr.timerStatePaused;
+      startBtn.textContent = tr.timerBtnResume;
       startBtn.disabled = false;
       pauseBtn.disabled = true;
     } else if (timerStatus === "finished") {
-      timerStatePill.textContent = "Tamat";
-      startBtn.textContent = "Mula";
+      timerStatePill.textContent = tr.timerStateFinished;
+      startBtn.textContent = tr.timerBtnStart;
       startBtn.disabled = false;
       pauseBtn.disabled = true;
     } else {
-      timerStatePill.textContent = "Sedia";
-      startBtn.textContent = "Mula";
+      timerStatePill.textContent = tr.timerStateReady;
+      startBtn.textContent = tr.timerBtnStart;
       startBtn.disabled = false;
       pauseBtn.disabled = true;
+    }
+
+    if (timerMsgKey && tr[timerMsgKey]) {
+      timerMessageEl.textContent = tr[timerMsgKey];
     }
   }
 
@@ -2862,7 +3317,7 @@ footer {
     }
   }
 
-  function setTimerSeconds(sec, customMsg = "Timer sedia.") {
+  function setTimerSeconds(sec, msgKey = "timerMsgReady") {
     clearTimerInterval();
     const clamped = Math.max(0, Math.min(99 * 60 + 59, Math.floor(sec)));
     totalDuration = clamped > 0 ? clamped : 1;
@@ -2872,7 +3327,7 @@ footer {
     minsInput.value = Math.floor(clamped / 60);
     secsInput.value = clamped % 60;
     timerBannerEl.classList.remove("visible");
-    timerMessageEl.textContent = customMsg;
+    timerMsgKey = msgKey;
     updateTimerDisplay();
   }
 
@@ -2880,14 +3335,14 @@ footer {
     clearTimerInterval();
     remaining = 0;
     timerStatus = "finished";
+    timerMsgKey = "timerMsgDone";
     updateTimerDisplay();
 
     if (!hasNotifiedThisSession) {
       hasNotifiedThisSession = true;
       playNotificationSound(false);
       timerBannerEl.classList.add("visible");
-      timerMessageEl.textContent = "Masa tamat. Rehat sekejap dan sambung hanya jika selesa.";
-      showToast("Timer tamat! Rehat sekejap dan minum air.");
+      showToast(t().toastTimerDone);
 
       if (store.settings.vibrationEnabled && "vibrate" in navigator) {
         try { navigator.vibrate([180, 90, 180]); } catch (e) {}
@@ -2911,7 +3366,8 @@ footer {
     if (timerStatus === "idle" || timerStatus === "finished") {
       const inputSec = sanitizeInputsToSeconds();
       if (inputSec <= 0) {
-        timerMessageEl.textContent = "Tetapkan masa sekurang-kurangnya 1 saat dahulu.";
+        timerMsgKey = "timerMsgNeedTime";
+        updateTimerDisplay();
         return;
       }
       totalDuration = inputSec;
@@ -2920,14 +3376,15 @@ footer {
     }
 
     if (remaining <= 0) {
-      timerMessageEl.textContent = "Tetapkan masa dahulu.";
+      timerMsgKey = "timerMsgNeedTime";
+      updateTimerDisplay();
       return;
     }
 
     timerBannerEl.classList.remove("visible");
     timerStatus = "running";
     timerEndTimestamp = Date.now() + remaining * 1000;
-    timerMessageEl.textContent = "Timer sedang berjalan…";
+    timerMsgKey = "timerMsgRunning";
     updateTimerDisplay();
 
     timerInterval = setInterval(() => {
@@ -2946,7 +3403,7 @@ footer {
     clearTimerInterval();
     remaining = Math.max(0, (timerEndTimestamp - Date.now()) / 1000);
     timerStatus = "paused";
-    timerMessageEl.textContent = "Timer dijeda. Tekan Sambung untuk teruskan.";
+    timerMsgKey = "timerMsgPaused";
     updateTimerDisplay();
   }
 
@@ -2954,27 +3411,27 @@ footer {
   pauseBtn.addEventListener("click", pauseTimer);
   document.getElementById("reset").addEventListener("click", () => {
     const sec = sanitizeInputsToSeconds();
-    setTimerSeconds(sec, "Timer ditetapkan semula.");
+    setTimerSeconds(sec, "timerMsgReset");
   });
 
   document.getElementById("quick20").addEventListener("click", () => {
     ensureAudioContext();
-    setTimerSeconds(20, "Preset 20 saat sedia.");
+    setTimerSeconds(20, "timerPreset20");
   });
   document.getElementById("quick30").addEventListener("click", () => {
     ensureAudioContext();
-    setTimerSeconds(30, "Preset 30 saat sedia.");
+    setTimerSeconds(30, "timerPreset30");
   });
   document.getElementById("quickRest").addEventListener("click", () => {
     ensureAudioContext();
-    setTimerSeconds(40, "Preset Rehat 40 saat sedia.");
+    setTimerSeconds(40, "timerPreset40");
   });
 
   [minsInput, secsInput].forEach((input) => {
     input.addEventListener("change", () => {
       if (timerStatus !== "running") {
         const sec = sanitizeInputsToSeconds();
-        setTimerSeconds(sec, "Tempoh timer dikemas kini.");
+        setTimerSeconds(sec, "timerMsgUpdated");
       }
     });
   });
@@ -2982,13 +3439,16 @@ footer {
   document.getElementById("testSoundBtn").addEventListener("click", () => {
     ensureAudioContext();
     playNotificationSound(true);
-    showToast("Bunyi notifikasi dimainkan.");
+    showToast(t().toastTestSound);
   });
 
   // ==============================
   // 12. SETTINGS & THEME CONTROLS
   // ==============================
   const settingsModal = document.getElementById("settingsModal");
+  const settingLang = document.getElementById("settingLang");
+  const langToggleBtn = document.getElementById("langToggleBtn");
+  const langToggleLabel = document.getElementById("langToggleLabel");
   const settingSound = document.getElementById("settingSound");
   const settingSoundType = document.getElementById("settingSoundType");
   const settingVolume = document.getElementById("settingVolume");
@@ -3003,7 +3463,13 @@ footer {
 
   function syncSettingsUI() {
     const s = store.settings;
+    const tr = t();
+    const curLang = getLang();
     document.documentElement.setAttribute("data-theme", s.theme || "dark-fantasy");
+    document.documentElement.setAttribute("lang", curLang);
+
+    settingLang.value = curLang;
+    langToggleLabel.textContent = curLang === "en" ? "BM" : "EN";
 
     const volPct = Math.round((Number(s.volume) || 0) * 100);
     settingSound.checked = !!s.soundEnabled;
@@ -3015,16 +3481,33 @@ footer {
     settingVibration.checked = !!s.vibrationEnabled;
     settingTheme.value = s.theme || "dark-fantasy";
 
-    quickMuteLabel.textContent = s.soundEnabled ? "Bunyi: ON" : "Bunyi: OFF";
+    quickMuteLabel.textContent = s.soundEnabled ? tr.soundOnBtn : tr.soundOffBtn;
     quickMuteBtn.className = s.soundEnabled ? "btn-secondary btn-sm" : "btn-danger btn-sm";
   }
+
+  function setLanguage(newLang) {
+    store.settings.lang = newLang === "en" ? "en" : "ms";
+    saveStore();
+    syncSettingsUI();
+    updateTimerDisplay();
+    render();
+    showToast(t().toastLangSwitched, "purple");
+  }
+
+  langToggleBtn.addEventListener("click", () => {
+    setLanguage(getLang() === "en" ? "ms" : "en");
+  });
+
+  settingLang.addEventListener("change", (e) => {
+    setLanguage(e.target.value);
+  });
 
   quickMuteBtn.addEventListener("click", () => {
     ensureAudioContext();
     store.settings.soundEnabled = !store.settings.soundEnabled;
     saveStore();
     syncSettingsUI();
-    showToast(store.settings.soundEnabled ? "Bunyi timer diaktifkan." : "Bunyi timer disenyapkan.");
+    showToast(store.settings.soundEnabled ? t().toastSoundOn : t().toastSoundOff);
   });
 
   function updateVolume(pct) {
@@ -3116,7 +3599,7 @@ footer {
     resetConfirmBox.classList.add("hidden");
     settingsModal.classList.add("hidden");
     render();
-    showToast("Semua statistik dan sejarah telah ditetapkan semula.");
+    showToast(t().toastResetDone);
   });
 
   // ==============================
