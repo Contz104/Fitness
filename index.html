@@ -1146,11 +1146,242 @@ footer {
   margin-top: 14px;
 }
 
+/* BMI & Weight Tracker */
+.body-metrics-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.text-input {
+  width: 100%;
+  background: var(--bg2);
+  border: 1px solid rgba(255, 215, 0, 0.24);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 9px 11px;
+  font-size: 14.5px;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.14);
+}
+
+.bmi-result-panel {
+  margin-top: 14px;
+  padding: 15px;
+  border-radius: 13px;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(139, 92, 246, 0.14), transparent 50%),
+    rgba(20, 20, 20, 0.85);
+  border: 1px solid rgba(255, 215, 0, 0.26);
+}
+
+.bmi-score-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bmi-score {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.bmi-scale-wrap {
+  margin-top: 12px;
+}
+
+.bmi-scale-bar {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #60A5FA 0%, #60A5FA 22%, #4ADE80 22%, #4ADE80 54%, #FFD700 54%, #FFD700 78%, #A78BFA 78%, #A78BFA 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.bmi-marker {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #F5F5F5;
+  border: 2.5px solid #090909;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.85);
+  transform: translate(-50%, -50%);
+  transition: left .3s ease;
+}
+
+.bmi-scale-ticks {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.notice-box {
+  margin-top: 12px;
+  padding: 11px 13px;
+  border-radius: 11px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  background: rgba(139, 92, 246, 0.11);
+  border: 1px solid rgba(139, 92, 246, 0.36);
+  color: #E4E4E7;
+}
+
+.notice-box.disclaimer {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+}
+
+.weight-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.weight-stat-card {
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(20, 20, 20, 0.78);
+  border: 1px solid var(--line-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.weight-stat-card strong {
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.weight-stat-card strong.purple {
+  color: #C4B5FD;
+}
+
+.weight-form-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: end;
+  margin-top: 12px;
+}
+
+.weight-entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 290px;
+  overflow-y: auto;
+  margin-top: 12px;
+  padding-right: 4px;
+}
+
+.weight-entry-item {
+  padding: 11px 13px;
+  border-radius: 11px;
+  background: rgba(20, 20, 20, 0.74);
+  border: 1px solid var(--line-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weight-entry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.weight-entry-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.weight-edit-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.view-tabs {
+  display: inline-flex;
+  gap: 5px;
+  background: rgba(20, 20, 20, 0.85);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--line-subtle);
+}
+
+.view-tab {
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+
+.view-tab.active {
+  background: rgba(255, 215, 0, 0.14);
+  color: var(--gold);
+  border-color: rgba(255, 215, 0, 0.35);
+}
+
+.inline-error {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: #FCA5A5;
+}
+
 /* Responsive */
 @media (max-width: 980px) {
   .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .two-col, .charts-grid, .history-grid { grid-template-columns: 1fr; }
+  .two-col, .charts-grid, .history-grid, .body-metrics-grid { grid-template-columns: 1fr; }
   .achievements-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .weight-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 680px) {
@@ -1163,6 +1394,7 @@ footer {
   .day-row { flex-direction: column; align-items: flex-start; }
   .day-check-label { align-self: flex-end; }
   .achievements-grid { grid-template-columns: 1fr; }
+  .form-grid-2, .weight-form-row, .weight-edit-row { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -1190,6 +1422,7 @@ footer {
         <a class="nav-pill" href="#chartsSection" data-i18n="navAnalytics">Analitik</a>
         <a class="nav-pill" href="#scheduleSection" data-i18n="navSchedule">Jadual</a>
         <a class="nav-pill" href="#historySection" data-i18n="navHistory">Sejarah</a>
+        <a class="nav-pill" href="#bodyMetricsSection" data-i18n="navBody">BMI &amp; Berat</a>
       </nav>
       <button type="button" class="btn-mystic btn-sm" id="langToggleBtn" title="Switch language / Tukar bahasa">
         <span id="langToggleLabel">EN</span>
@@ -1506,6 +1739,153 @@ footer {
     </div>
   </section>
 
+  <!-- BMI CALCULATOR & WEIGHT TRACKER -->
+  <section id="bodyMetricsSection" aria-label="BMI Calculator and Weight Tracker">
+    <div class="body-metrics-grid">
+      <!-- BMI CALCULATOR -->
+      <div class="card card-mystic" id="bmiCard">
+        <div class="row">
+          <h2>
+            <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 7l-2 6h4l-2-6z"/><path d="M17 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg>
+            <span data-i18n="bmiTitle">Kalkulator BMI</span>
+          </h2>
+          <button type="button" class="btn-secondary btn-sm hidden" id="bmiUseLatestBtn" data-i18n="bmiUseLatest">Guna berat terkini</button>
+        </div>
+        <p class="small" style="margin:6px 0 0" data-i18n="bmiSub">Kira indeks jisim badan (BMI) secara automatik apabila tinggi dan berat diubah.</p>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="bmiHeight" data-i18n="bmiHeightLabel">Tinggi (cm)</label>
+            <input class="text-input" id="bmiHeight" type="number" min="50" max="250" step="0.5" placeholder="170" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label for="bmiWeight" data-i18n="bmiWeightLabel">Berat (kg)</label>
+            <input class="text-input" id="bmiWeight" type="number" min="15" max="350" step="0.1" placeholder="70" inputmode="decimal">
+          </div>
+        </div>
+
+        <div class="form-grid-2" style="align-items:center">
+          <div class="field">
+            <label for="bmiAge" data-i18n="bmiAgeLabel">Umur (pilihan)</label>
+            <input class="text-input" id="bmiAge" type="number" min="5" max="120" step="1" placeholder="18+" inputmode="numeric">
+          </div>
+          <label class="day-check-label" style="justify-content:flex-start;margin-top:18px">
+            <input type="checkbox" id="bmiUnder18">
+            <span data-i18n="bmiUnder18Label">Bawah 18 tahun</span>
+          </label>
+        </div>
+
+        <div class="inline-error hidden" id="bmiError" role="alert"></div>
+
+        <div class="bmi-result-panel" id="bmiResultPanel">
+          <div class="bmi-score-row">
+            <div>
+              <div class="tiny" data-i18n="bmiScoreLabel">Nilai BMI</div>
+              <div class="bmi-score" id="bmiScore">—</div>
+            </div>
+            <span class="tag tag-muted" id="bmiCategoryTag">Masukkan data</span>
+          </div>
+
+          <div class="bmi-scale-wrap hidden" id="bmiAdultScale">
+            <div class="bmi-scale-bar">
+              <div class="bmi-marker" id="bmiMarker" style="left:50%"></div>
+            </div>
+            <div class="bmi-scale-ticks">
+              <span>&lt;18.5</span>
+              <span>18.5–24.9</span>
+              <span>25–29.9</span>
+              <span>30+</span>
+            </div>
+          </div>
+
+          <p class="small" id="bmiMeaning" style="margin:10px 0 0"></p>
+        </div>
+
+        <div class="notice-box hidden" id="bmiYouthNotice" role="note"></div>
+        <div class="notice-box disclaimer" id="bmiDisclaimer" data-i18n="bmiDisclaimer">
+          BMI hanyalah penunjuk saringan umum berdasarkan tinggi dan berat — bukan diagnosis perubatan dan bukan ukuran kesihatan yang lengkap.
+        </div>
+      </div>
+
+      <!-- WEIGHT JOURNAL -->
+      <div class="card card-accent" id="weightJournalCard">
+        <div class="row">
+          <h2>
+            <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="14" y2="12"/></svg>
+            <span data-i18n="weightJournalTitle">Jurnal Berat Badan</span>
+          </h2>
+          <span class="tag tag-purple" id="weightCountTag">0 Rekod</span>
+        </div>
+        <p class="small" style="margin:6px 0 0" data-i18n="weightJournalSub">Rekod berat anda secara berkala. Tarikh direkod secara automatik dan disimpan secara berasingan dalam peranti ini.</p>
+
+        <form id="weightForm" class="weight-form-row" novalidate>
+          <div class="field">
+            <label for="weightEntryInput" data-i18n="weightInputLabel">Berat baharu (kg)</label>
+            <input class="text-input" id="weightEntryInput" type="number" min="15" max="350" step="0.1" placeholder="72.5" inputmode="decimal" required>
+          </div>
+          <div class="field">
+            <label for="weightDateInput" data-i18n="weightDateLabel">Tarikh</label>
+            <input class="text-input" id="weightDateInput" type="date" required>
+          </div>
+          <button type="submit" class="btn-primary" id="addWeightBtn" data-i18n="addWeightBtn">Tambah Rekod</button>
+        </form>
+        <div class="inline-error hidden" id="weightFormError" role="alert"></div>
+
+        <div class="weight-stats-grid">
+          <div class="weight-stat-card">
+            <span class="tiny" data-i18n="weightLatestLabel">Berat Terkini</span>
+            <strong id="weightLatestVal">—</strong>
+            <span class="tiny" id="weightLatestDate">—</span>
+          </div>
+          <div class="weight-stat-card">
+            <span class="tiny" data-i18n="weightFirstLabel">Rekod Pertama</span>
+            <strong id="weightFirstVal">—</strong>
+            <span class="tiny" id="weightFirstDate">—</span>
+          </div>
+          <div class="weight-stat-card">
+            <span class="tiny" data-i18n="weightChangeLabel">Perubahan Sejak Mula</span>
+            <strong class="purple" id="weightTotalChangeVal">—</strong>
+            <span class="tiny" id="weightTotalChangeSub">—</span>
+          </div>
+          <div class="weight-stat-card">
+            <span class="tiny" data-i18n="weightPrevLabel">Rekod Sebelumnya</span>
+            <strong id="weightPrevVal">—</strong>
+            <span class="tiny" id="weightPrevDiff">—</span>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top:8px">
+          <h3 data-i18n="weightEntriesHeading">Sejarah Berat</h3>
+          <span class="tiny" data-i18n="weightNeutralHint">Perubahan dipaparkan secara neutral</span>
+        </div>
+        <div class="weight-entries-list" id="weightEntriesList"></div>
+      </div>
+    </div>
+
+    <!-- WEIGHT HISTORY GRAPH -->
+    <div class="card" id="weightGraphCard" style="margin-top:0">
+      <div class="row">
+        <h2>
+          <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+          <span data-i18n="weightChartTitle">Graf Sejarah Berat</span>
+        </h2>
+        <div class="view-tabs" role="tablist" aria-label="Weight chart timeframe">
+          <button type="button" class="view-tab active" data-weight-view="all" id="weightViewAll" data-i18n="weightViewAll">Semua</button>
+          <button type="button" class="view-tab" data-weight-view="weekly" id="weightViewWeekly" data-i18n="weightViewWeekly">Mingguan</button>
+          <button type="button" class="view-tab" data-weight-view="monthly" id="weightViewMonthly" data-i18n="weightViewMonthly">Bulanan</button>
+        </div>
+      </div>
+      <p class="tiny" id="weightGraphHint" style="margin:6px 0 0"></p>
+      <div class="chart-wrap" style="height:265px">
+        <canvas id="weightHistoryChart"></canvas>
+        <div class="empty-overlay hidden" id="weightChartEmpty">
+          <strong data-i18n="weightChartEmptyTitle">Belum Ada Rekod Berat</strong>
+          <span data-i18n="weightChartEmptyDesc">Tambahkan rekod berat pertama anda di Jurnal Berat Badan untuk melihat graf sebenar dari semasa ke semasa.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SAFETY NOTES -->
   <section class="card">
     <h2>
@@ -1803,7 +2183,73 @@ footer {
           progDone: "7 / 7 selesai",
           prog: (n) => `${n} / 7 minggu ini`
         }
-      }
+      },
+      // BMI & Weight Tracker (BM)
+      navBody: "BMI & Berat",
+      bmiTitle: "Kalkulator BMI",
+      bmiUseLatest: "Guna berat terkini",
+      bmiSub: "Kira indeks jisim badan (BMI) secara automatik apabila tinggi dan berat diubah.",
+      bmiHeightLabel: "Tinggi (cm)",
+      bmiWeightLabel: "Berat (kg)",
+      bmiAgeLabel: "Umur (pilihan)",
+      bmiUnder18Label: "Bawah 18 tahun",
+      bmiScoreLabel: "Nilai BMI",
+      bmiEnterData: "Masukkan data",
+      bmiPromptMeaning: "Masukkan tinggi (cm) dan berat (kg) untuk mengira BMI secara automatik.",
+      bmiInvalidInput: "Sila masukkan tinggi yang sah (50–250 cm) dan berat yang sah (15–350 kg).",
+      bmiYouthBadge: "Penilaian Bawah 18 Tahun",
+      bmiYouthMeaning: "Nilai BMI dikira sebagai rujukan nombor sahaja. Kategori BMI dewasa tidak digunakan untuk individu bawah 18 tahun.",
+      bmiYouthNotice: "Nota Umur (< 18 tahun): Bagi kanak-kanak dan remaja bawah 18 tahun, kategori BMI dewasa tidak terpakai kerana badan masih membesar. Penilaian BMI mengikut umur (BMI-for-age) memerlukan umur tepat dan jantina menggunakan carta persentil bersama doktor atau penjaga.",
+      bmiCatUnder: "Kurang Berat (Rujukan Dewasa)",
+      bmiCatNormal: "Julat Normal (Rujukan Dewasa)",
+      bmiCatOver: "Berat Berlebihan (Rujukan Dewasa)",
+      bmiCatObese: "Obesiti (Rujukan Dewasa)",
+      bmiMeanUnder: "Julat rujukan dewasa di bawah 18.5. BMI sahaja tidak menggambarkan jisim otot atau pemakanan — berbincang dengan profesional kesihatan jika perlu.",
+      bmiMeanNormal: "Julat rujukan dewasa antara 18.5 hingga 24.9. Kekalkan tabiat aktif, pemakanan seimbang dan rehat yang cukup.",
+      bmiMeanOver: "Julat rujukan dewasa antara 25.0 hingga 29.9. BMI tidak membezakan otot dengan lemak; fokus pada pergerakan konsisten dan gaya hidup sihat.",
+      bmiMeanObese: "Julat rujukan dewasa 30.0 dan ke atas. Ia hanya penunjuk awal — pertimbangkan nasihat profesional kesihatan untuk pelan yang sesuai dan selamat.",
+      bmiDisclaimer: "BMI hanyalah penunjuk saringan umum berdasarkan tinggi dan berat — bukan diagnosis perubatan dan bukan ukuran kesihatan yang lengkap.",
+      weightJournalTitle: "Jurnal Berat Badan",
+      weightJournalSub: "Rekod berat anda secara berkala. Tarikh direkod secara automatik dan disimpan secara berasingan dalam peranti ini.",
+      weightInputLabel: "Berat baharu (kg)",
+      weightDateLabel: "Tarikh",
+      addWeightBtn: "Tambah Rekod",
+      weightLatestLabel: "Berat Terkini",
+      weightFirstLabel: "Rekod Pertama",
+      weightChangeLabel: "Perubahan Sejak Mula",
+      weightPrevLabel: "Rekod Sebelumnya",
+      weightEntriesHeading: "Sejarah Berat",
+      weightNeutralHint: "Perubahan dipaparkan secara neutral",
+      weightRecordsCount: (n) => `${n} Rekod`,
+      weightInvalidError: "Sila masukkan berat yang sah (15–350 kg) dan tarikh yang sah.",
+      weightDuplicateError: "Rekod yang sama baru sahaja ditambah. Elakkan klik berganda atau ubah nilai/tarikh jika ingin menambah entri berbeza.",
+      weightEmptyListTitle: "Tiada Rekod Berat Lagi",
+      weightEmptyListDesc: "Masukkan berat pertama anda di atas untuk mula menjejak perubahan secara konsisten.",
+      weightChangeDec: (v) => `penurunan ${v} kg`,
+      weightChangeInc: (v) => `peningkatan ${v} kg`,
+      weightChangeNone: "Tiada perubahan",
+      weightFirstRecordTag: "Rekod pertama",
+      weightPrevComp: (diffText) => `Berbanding rekod sebelum: ${diffText}`,
+      weightNeedTwo: "Perlukan 2 rekod",
+      weightEditBtn: "Sunting",
+      weightSaveBtn: "Simpan",
+      weightDeleteBtn: "Padam",
+      weightConfirmDeleteText: "Padam rekod berat ini?",
+      weightConfirmDeleteYes: "Ya, Padam",
+      weightToastAdded: (w) => `Rekod berat ${w} kg berjaya disimpan.`,
+      weightToastUpdated: (w) => `Rekod berat dikemas kini kepada ${w} kg.`,
+      weightToastDeleted: "Rekod berat telah dipadam.",
+      weightChartTitle: "Graf Sejarah Berat",
+      weightViewAll: "Semua",
+      weightViewWeekly: "Mingguan",
+      weightViewMonthly: "Bulanan",
+      weightChartEmptyTitle: "Belum Ada Rekod Berat",
+      weightChartEmptyDesc: "Tambahkan rekod berat pertama anda di Jurnal Berat Badan untuk melihat graf sebenar dari semasa ke semasa.",
+      weightChartDataset: "Berat (kg)",
+      weightChartAvgDataset: "Purata Berat (kg)",
+      weightHintAll: (n) => n > 0 ? `Memaparkan ${n} rekod sebenar mengikut tarikh.` : "",
+      weightHintWeekly: (n) => n >= 2 ? `Purata mingguan daripada ${n} minggu yang mempunyai rekod.` : (n === 1 ? "Hanya 1 minggu mempunyai rekod setakat ini. Tambah rekod pada minggu berbeza untuk perbandingan mingguan." : ""),
+      weightHintMonthly: (n) => n >= 2 ? `Purata bulanan daripada ${n} bulan yang mempunyai rekod.` : (n === 1 ? "Hanya 1 bulan mempunyai rekod setakat ini. Tambah rekod pada bulan berbeza untuk perbandingan bulanan." : "")
     },
     en: {
       locale: "en-GB",
@@ -1974,7 +2420,73 @@ footer {
           progDone: "7 / 7 completed",
           prog: (n) => `${n} / 7 this week`
         }
-      }
+      },
+      // BMI & Weight Tracker (EN)
+      navBody: "BMI & Weight",
+      bmiTitle: "BMI Calculator",
+      bmiUseLatest: "Use latest weight",
+      bmiSub: "Automatically calculates your Body Mass Index (BMI) as you enter height and weight.",
+      bmiHeightLabel: "Height (cm)",
+      bmiWeightLabel: "Weight (kg)",
+      bmiAgeLabel: "Age (optional)",
+      bmiUnder18Label: "Under 18 years old",
+      bmiScoreLabel: "BMI Value",
+      bmiEnterData: "Enter values",
+      bmiPromptMeaning: "Enter your height (cm) and weight (kg) to calculate your BMI automatically.",
+      bmiInvalidInput: "Please enter a valid height (50–250 cm) and valid weight (15–350 kg).",
+      bmiYouthBadge: "Under-18 Assessment",
+      bmiYouthMeaning: "BMI value is shown as a numerical reference only. Adult BMI categories do not apply to users under 18.",
+      bmiYouthNotice: "Age-Appropriate Notice (Under 18): For children and teens under 18, adult BMI categories should not be used because bodies are still growing. BMI-for-age assessment requires exact age and sex using growth percentile charts with a healthcare professional or guardian.",
+      bmiCatUnder: "Underweight Range (Adult Reference)",
+      bmiCatNormal: "Normal Range (Adult Reference)",
+      bmiCatOver: "Overweight Range (Adult Reference)",
+      bmiCatObese: "Obese Range (Adult Reference)",
+      bmiMeanUnder: "Adult reference range below 18.5. BMI alone does not reflect muscle mass or nutrition — consider speaking with a healthcare professional if needed.",
+      bmiMeanNormal: "Adult reference range between 18.5 and 24.9. Keep up balanced habits, steady movement, and proper recovery.",
+      bmiMeanOver: "Adult reference range between 25.0 and 29.9. BMI does not distinguish muscle from body fat; focus on consistent habits and overall wellbeing.",
+      bmiMeanObese: "Adult reference range of 30.0 and above. Treat this only as an initial screening indicator and consult a healthcare professional for personalized guidance.",
+      bmiDisclaimer: "BMI is a general screening indicator based only on height and weight — not a medical diagnosis or a complete measure of health.",
+      weightJournalTitle: "Weight Journal",
+      weightJournalSub: "Log your weight entries over time. The date is recorded automatically and stored separately on this device.",
+      weightInputLabel: "New weight (kg)",
+      weightDateLabel: "Date",
+      addWeightBtn: "Add Entry",
+      weightLatestLabel: "Latest Weight",
+      weightFirstLabel: "First Record",
+      weightChangeLabel: "Progress Since First Record",
+      weightPrevLabel: "Previous Entry Comparison",
+      weightEntriesHeading: "Weight History",
+      weightNeutralHint: "Changes are displayed neutrally",
+      weightRecordsCount: (n) => `${n} ${n === 1 ? "Entry" : "Entries"}`,
+      weightInvalidError: "Please enter a valid weight (15–350 kg) and a valid date.",
+      weightDuplicateError: "This exact entry was just saved. Avoid double-clicking or adjust the value/date to add another entry.",
+      weightEmptyListTitle: "No Weight Entries Yet",
+      weightEmptyListDesc: "Add your first weight record above to start tracking your actual history over time.",
+      weightChangeDec: (v) => `${v} kg decrease`,
+      weightChangeInc: (v) => `${v} kg increase`,
+      weightChangeNone: "No change",
+      weightFirstRecordTag: "First record",
+      weightPrevComp: (diffText) => `Vs previous entry: ${diffText}`,
+      weightNeedTwo: "Needs 2 entries",
+      weightEditBtn: "Edit",
+      weightSaveBtn: "Save",
+      weightDeleteBtn: "Delete",
+      weightConfirmDeleteText: "Delete this weight entry?",
+      weightConfirmDeleteYes: "Yes, Delete",
+      weightToastAdded: (w) => `Weight entry ${w} kg saved.`,
+      weightToastUpdated: (w) => `Weight entry updated to ${w} kg.`,
+      weightToastDeleted: "Weight entry deleted.",
+      weightChartTitle: "Weight History Graph",
+      weightViewAll: "All",
+      weightViewWeekly: "Weekly",
+      weightViewMonthly: "Monthly",
+      weightChartEmptyTitle: "No Weight Records Yet",
+      weightChartEmptyDesc: "Add your first weight entry in the Weight Journal to view your recorded graph over time.",
+      weightChartDataset: "Weight (kg)",
+      weightChartAvgDataset: "Average Weight (kg)",
+      weightHintAll: (n) => n > 0 ? `Showing ${n} actual recorded ${n === 1 ? "entry" : "entries"} by date.` : "",
+      weightHintWeekly: (n) => n >= 2 ? `Weekly averages across ${n} recorded weeks.` : (n === 1 ? "Only 1 recorded week so far. Add entries in another week to compare weekly trends." : ""),
+      weightHintMonthly: (n) => n >= 2 ? `Monthly averages across ${n} recorded months.` : (n === 1 ? "Only 1 recorded month so far. Add entries in another month to compare monthly trends." : "")
     }
   };
 
@@ -3124,6 +3636,7 @@ footer {
     // Charts & History
     renderCharts(metrics);
     renderHistory(metrics);
+    if (typeof renderBodyMetrics === "function") renderBodyMetrics();
   }
 
   function toggleDayCompletion(dIdx, isDone) {
@@ -3603,7 +4116,592 @@ footer {
   });
 
   // ==============================
-  // 13. INITIALIZE APPLICATION
+  // 13. BMI CALCULATOR & WEIGHT TRACKER (SEPARATE STORAGE KEY)
+  // ==============================
+  const weightStorageKey = "contzFitnessWeightHistoryV1";
+  let weightChart = null;
+  let weightChartView = "all"; // all | weekly | monthly
+  let editingWeightId = null;
+  let confirmingDeleteWeightId = null;
+  let lastWeightSubmitSig = "";
+  let lastWeightSubmitTime = 0;
+
+  function loadWeightStore() {
+    let raw = {};
+    try {
+      raw = JSON.parse(localStorage.getItem(weightStorageKey) || "{}");
+      if (!raw || typeof raw !== "object") raw = {};
+    } catch (e) {
+      raw = {};
+    }
+
+    const entries = Array.isArray(raw.entries)
+      ? raw.entries
+          .filter((item) => item && typeof item === "object" && Number.isFinite(Number(item.weight)) && Number(item.weight) >= 15 && Number(item.weight) <= 350 && typeof item.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.date))
+          .map((item) => ({
+            id: String(item.id || `w_${item.date}_${Math.random().toString(36).slice(2, 8)}`),
+            date: item.date,
+            weight: Math.round(Number(item.weight) * 10) / 10,
+            createdAt: Number(item.createdAt) || Date.now()
+          }))
+      : [];
+
+    const profile = raw.profile && typeof raw.profile === "object" ? raw.profile : {};
+    return {
+      version: 1,
+      profile: {
+        heightCm: Number.isFinite(Number(profile.heightCm)) && Number(profile.heightCm) > 0 ? Number(profile.heightCm) : "",
+        weightKg: Number.isFinite(Number(profile.weightKg)) && Number(profile.weightKg) > 0 ? Number(profile.weightKg) : "",
+        age: Number.isFinite(Number(profile.age)) && Number(profile.age) > 0 ? Number(profile.age) : "",
+        under18: !!profile.under18
+      },
+      entries
+    };
+  }
+
+  let weightStore = loadWeightStore();
+
+  function saveWeightStore() {
+    try {
+      localStorage.setItem(weightStorageKey, JSON.stringify(weightStore));
+    } catch (e) {
+      // Ignore storage quota errors gracefully
+    }
+  }
+
+  function getSortedWeightEntriesAsc() {
+    return [...weightStore.entries].sort((a, b) => {
+      if (a.date !== b.date) return a.date.localeCompare(b.date);
+      return (a.createdAt || 0) - (b.createdAt || 0);
+    });
+  }
+
+  function formatKg(val) {
+    return `${Number(val).toFixed(1)} kg`;
+  }
+
+  function formatWeightDelta(diff, tr) {
+    const rounded = Math.round(diff * 10) / 10;
+    if (Math.abs(rounded) < 0.05) return tr.weightChangeNone;
+    const absText = Math.abs(rounded).toFixed(1);
+    return rounded < 0 ? tr.weightChangeDec(absText) : tr.weightChangeInc(absText);
+  }
+
+  // BMI Elements & Logic
+  const bmiHeightEl = document.getElementById("bmiHeight");
+  const bmiWeightEl = document.getElementById("bmiWeight");
+  const bmiAgeEl = document.getElementById("bmiAge");
+  const bmiUnder18El = document.getElementById("bmiUnder18");
+  const bmiUseLatestBtn = document.getElementById("bmiUseLatestBtn");
+  const bmiErrorEl = document.getElementById("bmiError");
+  const bmiScoreEl = document.getElementById("bmiScore");
+  const bmiCategoryTagEl = document.getElementById("bmiCategoryTag");
+  const bmiAdultScaleEl = document.getElementById("bmiAdultScale");
+  const bmiMarkerEl = document.getElementById("bmiMarker");
+  const bmiMeaningEl = document.getElementById("bmiMeaning");
+  const bmiYouthNoticeEl = document.getElementById("bmiYouthNotice");
+
+  // Restore saved BMI inputs
+  if (weightStore.profile.heightCm !== "") bmiHeightEl.value = weightStore.profile.heightCm;
+  if (weightStore.profile.weightKg !== "") bmiWeightEl.value = weightStore.profile.weightKg;
+  if (weightStore.profile.age !== "") bmiAgeEl.value = weightStore.profile.age;
+  bmiUnder18El.checked = !!weightStore.profile.under18;
+
+  function renderBmiCalculator() {
+    const tr = t();
+    const hRaw = String(bmiHeightEl.value || "").trim();
+    const wRaw = String(bmiWeightEl.value || "").trim();
+    const ageRaw = String(bmiAgeEl.value || "").trim();
+    const ageNum = ageRaw !== "" ? Number(ageRaw) : NaN;
+    const isUnder18 = !!bmiUnder18El.checked || (Number.isFinite(ageNum) && ageNum > 0 && ageNum < 18);
+
+    const asc = getSortedWeightEntriesAsc();
+    bmiUseLatestBtn.classList.toggle("hidden", asc.length === 0);
+
+    // Show youth notice whenever under 18 is selected or age < 18
+    bmiYouthNoticeEl.textContent = tr.bmiYouthNotice;
+    bmiYouthNoticeEl.classList.toggle("hidden", !isUnder18);
+
+    if (hRaw === "" || wRaw === "") {
+      bmiErrorEl.classList.add("hidden");
+      bmiScoreEl.textContent = "—";
+      bmiCategoryTagEl.textContent = isUnder18 ? tr.bmiYouthBadge : tr.bmiEnterData;
+      bmiCategoryTagEl.className = isUnder18 ? "tag tag-purple" : "tag tag-muted";
+      bmiAdultScaleEl.classList.add("hidden");
+      bmiMeaningEl.textContent = tr.bmiPromptMeaning;
+      return;
+    }
+
+    const heightCm = Number(hRaw);
+    const weightKg = Number(wRaw);
+    const validHeight = Number.isFinite(heightCm) && heightCm >= 50 && heightCm <= 250;
+    const validWeight = Number.isFinite(weightKg) && weightKg >= 15 && weightKg <= 350;
+
+    if (!validHeight || !validWeight) {
+      bmiErrorEl.textContent = tr.bmiInvalidInput;
+      bmiErrorEl.classList.remove("hidden");
+      bmiScoreEl.textContent = "—";
+      bmiCategoryTagEl.textContent = tr.bmiEnterData;
+      bmiCategoryTagEl.className = "tag tag-muted";
+      bmiAdultScaleEl.classList.add("hidden");
+      bmiMeaningEl.textContent = "";
+      return;
+    }
+
+    bmiErrorEl.classList.add("hidden");
+    const heightM = heightCm / 100;
+    const bmi = weightKg / (heightM * heightM);
+    const bmiRounded = Math.round(bmi * 10) / 10;
+    bmiScoreEl.textContent = bmiRounded.toFixed(1);
+
+    if (isUnder18) {
+      // Strictly avoid adult BMI categories for users under 18
+      bmiCategoryTagEl.textContent = tr.bmiYouthBadge;
+      bmiCategoryTagEl.className = "tag tag-purple";
+      bmiAdultScaleEl.classList.add("hidden");
+      bmiMeaningEl.textContent = tr.bmiYouthMeaning;
+      return;
+    }
+
+    // Adult (18+) reference ranges
+    let catLabel = tr.bmiCatNormal;
+    let meaning = tr.bmiMeanNormal;
+    let tagClass = "tag tag-green";
+
+    if (bmiRounded < 18.5) {
+      catLabel = tr.bmiCatUnder;
+      meaning = tr.bmiMeanUnder;
+      tagClass = "tag tag-purple";
+    } else if (bmiRounded < 25) {
+      catLabel = tr.bmiCatNormal;
+      meaning = tr.bmiMeanNormal;
+      tagClass = "tag tag-green";
+    } else if (bmiRounded < 30) {
+      catLabel = tr.bmiCatOver;
+      meaning = tr.bmiMeanOver;
+      tagClass = "tag";
+    } else {
+      catLabel = tr.bmiCatObese;
+      meaning = tr.bmiMeanObese;
+      tagClass = "tag tag-purple";
+    }
+
+    bmiCategoryTagEl.textContent = catLabel;
+    bmiCategoryTagEl.className = tagClass;
+    bmiMeaningEl.textContent = meaning;
+
+    // Map BMI 13..37 smoothly across 0%..100% scale
+    const markerPct = Math.max(2, Math.min(98, ((bmiRounded - 13) / (37 - 13)) * 100));
+    bmiMarkerEl.style.left = `${markerPct}%`;
+    bmiAdultScaleEl.classList.remove("hidden");
+  }
+
+  function persistBmiInputs() {
+    const h = Number(bmiHeightEl.value);
+    const w = Number(bmiWeightEl.value);
+    const a = Number(bmiAgeEl.value);
+    weightStore.profile.heightCm = Number.isFinite(h) && h > 0 ? h : "";
+    weightStore.profile.weightKg = Number.isFinite(w) && w > 0 ? w : "";
+    weightStore.profile.age = Number.isFinite(a) && a > 0 ? a : "";
+    weightStore.profile.under18 = !!bmiUnder18El.checked;
+    saveWeightStore();
+  }
+
+  bmiHeightEl.addEventListener("input", () => { persistBmiInputs(); renderBmiCalculator(); });
+  bmiWeightEl.addEventListener("input", () => { persistBmiInputs(); renderBmiCalculator(); });
+  bmiAgeEl.addEventListener("input", () => {
+    const a = Number(bmiAgeEl.value);
+    if (String(bmiAgeEl.value).trim() !== "" && Number.isFinite(a) && a > 0) {
+      bmiUnder18El.checked = a < 18;
+    }
+    persistBmiInputs();
+    renderBmiCalculator();
+  });
+  bmiUnder18El.addEventListener("change", () => {
+    if (!bmiUnder18El.checked && Number(bmiAgeEl.value) > 0 && Number(bmiAgeEl.value) < 18) {
+      bmiAgeEl.value = "";
+    }
+    persistBmiInputs();
+    renderBmiCalculator();
+  });
+  bmiUseLatestBtn.addEventListener("click", () => {
+    const asc = getSortedWeightEntriesAsc();
+    if (asc.length > 0) {
+      bmiWeightEl.value = asc[asc.length - 1].weight.toFixed(1);
+      persistBmiInputs();
+      renderBmiCalculator();
+    }
+  });
+
+  // Weight Journal & Graph Logic
+  const weightFormEl = document.getElementById("weightForm");
+  const weightEntryInput = document.getElementById("weightEntryInput");
+  const weightDateInput = document.getElementById("weightDateInput");
+  const weightFormError = document.getElementById("weightFormError");
+
+  // Default date input automatically to today's local date
+  weightDateInput.value = todayKey;
+
+  function renderWeightChart(ascEntries) {
+    const tr = t();
+    const emptyEl = document.getElementById("weightChartEmpty");
+    const hintEl = document.getElementById("weightGraphHint");
+
+    document.querySelectorAll("[data-weight-view]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.weightView === weightChartView);
+    });
+
+    if (ascEntries.length === 0) {
+      emptyEl.classList.remove("hidden");
+      hintEl.textContent = "";
+      if (weightChart) {
+        weightChart.destroy();
+        weightChart = null;
+      }
+      return;
+    }
+
+    emptyEl.classList.add("hidden");
+
+    let labels = [];
+    let values = [];
+    let tooltipTitles = [];
+    let datasetLabel = tr.weightChartDataset;
+
+    if (weightChartView === "all") {
+      labels = ascEntries.map((e) => dateShortText(parseLocalDateKey(e.date)));
+      values = ascEntries.map((e) => e.weight);
+      tooltipTitles = ascEntries.map((e) => parseLocalDateKey(e.date).toLocaleDateString(tr.locale, { day: "numeric", month: "short", year: "numeric" }));
+      hintEl.textContent = tr.weightHintAll(ascEntries.length);
+    } else if (weightChartView === "weekly") {
+      const weekBuckets = new Map();
+      ascEntries.forEach((e) => {
+        const wk = toLocalDateKey(mondayOf(parseLocalDateKey(e.date)));
+        if (!weekBuckets.has(wk)) weekBuckets.set(wk, []);
+        weekBuckets.get(wk).push(e.weight);
+      });
+      const keys = Array.from(weekBuckets.keys()).sort();
+      datasetLabel = tr.weightChartAvgDataset;
+      labels = keys.map((wk) => dateShortText(parseLocalDateKey(wk)));
+      values = keys.map((wk) => {
+        const arr = weekBuckets.get(wk);
+        return Math.round((arr.reduce((s, v) => s + v, 0) / arr.length) * 10) / 10;
+      });
+      tooltipTitles = keys.map((wk) => {
+        const m = parseLocalDateKey(wk);
+        return tr.weekPrefix(`${dateShortText(m)} – ${dateShortText(addDays(m, 6))}`);
+      });
+      hintEl.textContent = tr.weightHintWeekly(keys.length);
+    } else {
+      const monthBuckets = new Map();
+      ascEntries.forEach((e) => {
+        const mk = e.date.slice(0, 7); // YYYY-MM
+        if (!monthBuckets.has(mk)) monthBuckets.set(mk, []);
+        monthBuckets.get(mk).push(e.weight);
+      });
+      const keys = Array.from(monthBuckets.keys()).sort();
+      datasetLabel = tr.weightChartAvgDataset;
+      labels = keys.map((mk) => {
+        const [y, m] = mk.split("-").map(Number);
+        return new Date(y, m - 1, 1).toLocaleDateString(tr.locale, { month: "short", year: "numeric" });
+      });
+      values = keys.map((mk) => {
+        const arr = monthBuckets.get(mk);
+        return Math.round((arr.reduce((s, v) => s + v, 0) / arr.length) * 10) / 10;
+      });
+      tooltipTitles = labels;
+      hintEl.textContent = tr.weightHintMonthly(keys.length);
+    }
+
+    if (typeof window.Chart === "undefined") return;
+
+    const minVal = Math.min(...values);
+    const maxVal = Math.max(...values);
+    const pad = Math.max(1, Math.round((maxVal - minVal) * 0.25 * 10) / 10);
+
+    if (weightChart) weightChart.destroy();
+    weightChart = new Chart(document.getElementById("weightHistoryChart"), {
+      type: "line",
+      data: {
+        labels,
+        datasets: [{
+          label: datasetLabel,
+          data: values,
+          borderColor: "#FFD700",
+          backgroundColor: "rgba(139, 92, 246, 0.16)",
+          pointBackgroundColor: "#8B5CF6",
+          pointBorderColor: "#FFD700",
+          pointBorderWidth: 2,
+          pointRadius: 5,
+          pointHoverRadius: 7,
+          fill: true,
+          tension: 0.28
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            ...chartTooltipStyle(),
+            callbacks: {
+              title: (items) => tooltipTitles[items[0].dataIndex] || "",
+              label: (item) => `${datasetLabel}: ${Number(item.raw).toFixed(1)} kg`
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { color: "rgba(255, 255, 255, 0.05)" },
+            ticks: { color: "#A1A1AA", font: { size: 11.5 } }
+          },
+          y: {
+            suggestedMin: Math.max(0, Math.floor(minVal - pad)),
+            suggestedMax: Math.ceil(maxVal + pad),
+            ticks: {
+              color: "#A1A1AA",
+              callback: (v) => `${v} kg`
+            },
+            grid: { color: "rgba(255, 255, 255, 0.06)" }
+          }
+        }
+      }
+    });
+  }
+
+  function renderWeightJournal() {
+    const tr = t();
+    const asc = getSortedWeightEntriesAsc();
+    const desc = [...asc].reverse();
+
+    document.getElementById("weightCountTag").textContent = tr.weightRecordsCount(asc.length);
+
+    if (asc.length === 0) {
+      document.getElementById("weightLatestVal").textContent = "—";
+      document.getElementById("weightLatestDate").textContent = "—";
+      document.getElementById("weightFirstVal").textContent = "—";
+      document.getElementById("weightFirstDate").textContent = "—";
+      document.getElementById("weightTotalChangeVal").textContent = "—";
+      document.getElementById("weightTotalChangeSub").textContent = "—";
+      document.getElementById("weightPrevVal").textContent = "—";
+      document.getElementById("weightPrevDiff").textContent = tr.weightNeedTwo;
+    } else {
+      const first = asc[0];
+      const latest = asc[asc.length - 1];
+      const totalDiff = latest.weight - first.weight;
+
+      document.getElementById("weightLatestVal").textContent = formatKg(latest.weight);
+      document.getElementById("weightLatestDate").textContent = dateShortText(parseLocalDateKey(latest.date));
+      document.getElementById("weightFirstVal").textContent = formatKg(first.weight);
+      document.getElementById("weightFirstDate").textContent = dateShortText(parseLocalDateKey(first.date));
+
+      if (asc.length === 1) {
+        document.getElementById("weightTotalChangeVal").textContent = "0.0 kg";
+        document.getElementById("weightTotalChangeSub").textContent = tr.weightFirstRecordTag;
+        document.getElementById("weightPrevVal").textContent = "—";
+        document.getElementById("weightPrevDiff").textContent = tr.weightNeedTwo;
+      } else {
+        const prev = asc[asc.length - 2];
+        const prevDiff = latest.weight - prev.weight;
+        const absTotal = Math.abs(Math.round(totalDiff * 10) / 10).toFixed(1);
+        document.getElementById("weightTotalChangeVal").textContent = `${absTotal} kg`;
+        document.getElementById("weightTotalChangeSub").textContent = formatWeightDelta(totalDiff, tr);
+        document.getElementById("weightPrevVal").textContent = formatKg(prev.weight);
+        document.getElementById("weightPrevDiff").textContent = formatWeightDelta(prevDiff, tr);
+      }
+    }
+
+    const listEl = document.getElementById("weightEntriesList");
+    if (desc.length === 0) {
+      listEl.innerHTML = `
+        <div class="history-log-box" style="text-align:center;padding:20px 14px">
+          <strong style="font-family:var(--font-display);color:var(--gold)">${tr.weightEmptyListTitle}</strong>
+          <p class="small" style="margin:6px 0 0">${tr.weightEmptyListDesc}</p>
+        </div>`;
+      renderWeightChart(asc);
+      return;
+    }
+
+    listEl.innerHTML = desc.map((entry) => {
+      const ascIdx = asc.findIndex((x) => x.id === entry.id);
+      const prevEntry = ascIdx > 0 ? asc[ascIdx - 1] : null;
+      const diffBadge = prevEntry
+        ? tr.weightPrevComp(formatWeightDelta(entry.weight - prevEntry.weight, tr))
+        : tr.weightFirstRecordTag;
+      const dateStr = parseLocalDateKey(entry.date).toLocaleDateString(tr.locale, {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      });
+
+      if (editingWeightId === entry.id) {
+        return `
+          <div class="weight-entry-item" data-entry-id="${entry.id}">
+            <div class="weight-edit-row">
+              <input class="text-input" type="number" step="0.1" min="15" max="350" value="${entry.weight.toFixed(1)}" data-edit-weight="${entry.id}" aria-label="${tr.weightInputLabel}">
+              <input class="text-input" type="date" value="${entry.date}" data-edit-date="${entry.id}" aria-label="${tr.weightDateLabel}">
+              <button type="button" class="btn-primary btn-sm" data-save-weight="${entry.id}">${tr.weightSaveBtn}</button>
+              <button type="button" class="btn-secondary btn-sm" data-cancel-edit="${entry.id}">${tr.cancelBtn}</button>
+            </div>
+          </div>`;
+      }
+
+      const isConfirmingDel = confirmingDeleteWeightId === entry.id;
+      return `
+        <div class="weight-entry-item" data-entry-id="${entry.id}">
+          <div class="weight-entry-top">
+            <div>
+              <div style="font-weight:700;font-size:15px;color:var(--gold)">${formatKg(entry.weight)}</div>
+              <div class="tiny">${dateStr} · ${diffBadge}</div>
+            </div>
+            <div class="weight-entry-actions">
+              <button type="button" class="btn-secondary btn-sm" data-edit-trigger="${entry.id}">${tr.weightEditBtn}</button>
+              <button type="button" class="btn-danger btn-sm" data-delete-trigger="${entry.id}">${tr.weightDeleteBtn}</button>
+            </div>
+          </div>
+          ${isConfirmingDel ? `
+            <div class="reset-confirm-box" style="margin-top:2px">
+              <div class="row">
+                <span class="tiny" style="color:#FECACA">${tr.weightConfirmDeleteText}</span>
+                <div class="row" style="gap:6px">
+                  <button type="button" class="btn-secondary btn-sm" data-cancel-delete="${entry.id}">${tr.cancelBtn}</button>
+                  <button type="button" class="btn-danger btn-sm" data-confirm-delete="${entry.id}">${tr.weightConfirmDeleteYes}</button>
+                </div>
+              </div>
+            </div>` : ""}
+        </div>`;
+    }).join("");
+
+    // Bind inline edit & delete actions
+    listEl.querySelectorAll("[data-edit-trigger]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        editingWeightId = btn.dataset.editTrigger;
+        confirmingDeleteWeightId = null;
+        renderWeightJournal();
+      });
+    });
+
+    listEl.querySelectorAll("[data-cancel-edit]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        editingWeightId = null;
+        weightFormError.classList.add("hidden");
+        renderWeightJournal();
+      });
+    });
+
+    listEl.querySelectorAll("[data-save-weight]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.saveWeight;
+        const wInput = listEl.querySelector(`[data-edit-weight="${id}"]`);
+        const dInput = listEl.querySelector(`[data-edit-date="${id}"]`);
+        const newW = Number(wInput && wInput.value);
+        const newD = String((dInput && dInput.value) || "").trim();
+
+        if (!Number.isFinite(newW) || newW < 15 || newW > 350 || !/^\d{4}-\d{2}-\d{2}$/.test(newD)) {
+          weightFormError.textContent = t().weightInvalidError;
+          weightFormError.classList.remove("hidden");
+          return;
+        }
+
+        const target = weightStore.entries.find((e) => e.id === id);
+        if (target) {
+          target.weight = Math.round(newW * 10) / 10;
+          target.date = newD;
+          saveWeightStore();
+          showToast(t().weightToastUpdated(target.weight.toFixed(1)));
+        }
+        editingWeightId = null;
+        weightFormError.classList.add("hidden");
+        renderBodyMetrics();
+      });
+    });
+
+    listEl.querySelectorAll("[data-delete-trigger]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        confirmingDeleteWeightId = btn.dataset.deleteTrigger;
+        editingWeightId = null;
+        renderWeightJournal();
+      });
+    });
+
+    listEl.querySelectorAll("[data-cancel-delete]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        confirmingDeleteWeightId = null;
+        renderWeightJournal();
+      });
+    });
+
+    listEl.querySelectorAll("[data-confirm-delete]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.confirmDelete;
+        weightStore.entries = weightStore.entries.filter((e) => e.id !== id);
+        confirmingDeleteWeightId = null;
+        saveWeightStore();
+        renderBodyMetrics();
+        showToast(t().weightToastDeleted);
+      });
+    });
+
+    renderWeightChart(asc);
+  }
+
+  function renderBodyMetrics() {
+    renderBmiCalculator();
+    renderWeightJournal();
+  }
+
+  weightFormEl.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const tr = t();
+    const weightVal = Number(weightEntryInput.value);
+    const dateVal = String(weightDateInput.value || todayKey).trim();
+
+    if (!Number.isFinite(weightVal) || weightVal < 15 || weightVal > 350 || !/^\d{4}-\d{2}-\d{2}$/.test(dateVal)) {
+      weightFormError.textContent = tr.weightInvalidError;
+      weightFormError.classList.remove("hidden");
+      return;
+    }
+
+    const roundedWeight = Math.round(weightVal * 10) / 10;
+    const submitSig = `${dateVal}|${roundedWeight}`;
+    const nowTs = Date.now();
+
+    // Prevent accidental double-click duplicates
+    if (submitSig === lastWeightSubmitSig && nowTs - lastWeightSubmitTime < 3000) {
+      weightFormError.textContent = tr.weightDuplicateError;
+      weightFormError.classList.remove("hidden");
+      return;
+    }
+
+    lastWeightSubmitSig = submitSig;
+    lastWeightSubmitTime = nowTs;
+    weightFormError.classList.add("hidden");
+
+    weightStore.entries.push({
+      id: `w_${nowTs}_${Math.random().toString(36).slice(2, 7)}`,
+      date: dateVal,
+      weight: roundedWeight,
+      createdAt: nowTs
+    });
+
+    saveWeightStore();
+    weightEntryInput.value = "";
+    weightDateInput.value = todayKey;
+    renderBodyMetrics();
+    showToast(tr.weightToastAdded(roundedWeight.toFixed(1)));
+  });
+
+  document.querySelectorAll("[data-weight-view]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      weightChartView = btn.dataset.weightView || "all";
+      renderWeightChart(getSortedWeightEntriesAsc());
+    });
+  });
+
+  // ==============================
+  // 14. INITIALIZE APPLICATION
   // ==============================
   syncSettingsUI();
   updateTimerDisplay();
